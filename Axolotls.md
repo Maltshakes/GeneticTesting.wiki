@@ -68,3 +68,9 @@ Hue value of the eyes, only expressed if the eye type locus is not homo wildtype
 * **Blue** - Blu
 * **Purple** - Pur
 * **Magenta** - Mag 
+
+### Other Body Traits
+Testing coming in future update
+
+### Production Genes
+Testing coming in future update
