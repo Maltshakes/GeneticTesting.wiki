@@ -63,8 +63,12 @@ _A "+" is shorthand for the wildtype allele_
 * **Legacy Brockling** - LBr -
 
 
+***
+
 ### Other Body Traits
 Testing coming in future update
+
+***
 
 ### Production Genes
 Testing coming in future update
