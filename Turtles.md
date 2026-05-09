@@ -14,7 +14,7 @@ _A "+" is shorthand for the wildtype allele_
 
 **Lavender** - lav - 
 
-**Hue Darkener** - The range of pigment darkeners present, which is controlled by polygenes. This range is summarized on a scale of... 
+**Darkness** - The range of pigment darkeners present, which is controlled by polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Medium - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest amount of hue darkener possible and Max being the most.
 
 **Golden** - The range of yellow pigment present, which is controlled by polygenes. This range is summarized on a scale of... 
 
