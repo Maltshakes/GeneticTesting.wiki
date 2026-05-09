@@ -1,0 +1,11 @@
+The Genetic Animals mod adds genetics to vanilla animals, making each animal unique with millions of different gene combinations possible. These genetics not only determine how an animal looks, but also determines their production capabilities. When you breed animals, their children will inherit genes from their parents, allowing you to strategically breed your perfect herds and companions. 
+
+To receive a summary about a particular GA animal's genetics, use a vanilla book on them. The documentation in this wiki will help you understand more specifics about the genes your animals possess. 
+
+Common Terminology:
+* Gene - A specific segment of an animal's DNA, which is made up of a pair of alleles that determine what traits are expressed.
+* Allele - The different expressions possible for a gene. Some genes are only known to have two different alleles, but others can have up to 11 or more. Specific alleles are referenced in the book with short letter sequences, the full name can be found on the relevant wiki page.
+* Recessive - An allele that requires two copies to be able to be expressed. Usually uses lowercase letters when mentioned in the gene book.
+* Dominant - An allele that only requires one copy to be able to be expressed. Usually uses uppercase letters when mentioned in the gene book.
+* Co-dominant - An allele that does not dominate the other, different allele, but instead expresses along with the other allele. (eg. red allele + white allele = red and white expression).
+* Incomplete dominant - An allele that blends with the other, different allele. (eg. red allele + white allele = pink expression).
