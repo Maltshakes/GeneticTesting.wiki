@@ -62,8 +62,12 @@ _A "+" is shorthand for the wildtype allele_
 **Blue Eyes** - blu -
 
 
+***
+
 ### Other Body Traits
 Testing coming in future update
+
+***
 
 ### Production Genes
 Testing coming in future update
