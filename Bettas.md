@@ -1,3 +1,5 @@
+_Bettas are only available if you have the Genetic Bettas add-on installed_
+
 ### Color Genes
 
 _A "+" is shorthand for the wildtype allele_
