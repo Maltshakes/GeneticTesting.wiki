@@ -24,8 +24,8 @@ _A '+' is shorthand for the wildtype allele_
 
 **Cheekspots** - CS - a dominant allele that adds a round cheek marking to the axolotl's face. The color of the cheeks are the same as the axolotl's gills.
 
-**Extra Pigments**
-Extra Pigment genes allow the axolotls to express colorful hue genes besides their natural pigments. The expressed hue of an axolotl is precisely between the hue of its inherited hue genes on a hue circle, and if the hues are very different the expressed hue will become lighter and lighter, allowing for pastel colors. Hues that are exactly opposite each other will cause the axolotl to express white coloration.
+_Note on Extra Pigments_:
+ Extra Pigment genes allow the axolotls to express colorful hues alongside their natural pigments. The expressed hue of an axolotl is precisely between the hue of its inherited hue genes on a hue circle, and if the hues are very different the expressed hue will become lighter and lighter, allowing for pastel colors. Hues that are exactly opposite each other will cause the axolotl to express white coloration.
 
 **Body EP**
 * **Wildtype** - + - recessive allele that suppresses expression of colorful hues but allows natural pigments.
