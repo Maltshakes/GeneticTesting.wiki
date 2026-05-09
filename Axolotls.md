@@ -28,9 +28,9 @@ _A '+' is shorthand for the wildtype allele_
 Extra Pigment genes allow the axolotls to express colorful hue genes. The expressed hue of an axolotl is precisely between the hue of its inherited hue genes on a hue circle, and if the hues are very different the expressed hue will become lighter and lighter, allowing for pastel colors. Hues that are exactly opposite each other will cause the axolotl to express white coloration.
 
 **Body EP**
-* **Wildtype **- + - recessive allele that suppresses expression of colorful hues but allows natural pigments.
+* **Wildtype** - + - recessive allele that suppresses expression of colorful hues but allows natural pigments.
 * **Extra Pigment** - EP - dominant allele that allows the axolotl to express colorful hues through their natural pigments.
-* **Green/Glow Fluorescent Protein **- GFP - dominant allele that allows axolotls to express colorful hues through their natural pigments and glow like glow squids. Recessive to EP.
+* **Green/Glow Fluorescent Protein** - GFP - dominant allele that allows axolotls to express colorful hues through their natural pigments and glow like glow squids. Recessive to EP.
 
 **Body Color**
 Hue value of the body, only expressed if the body EP locus is not homo wildtype.
@@ -48,19 +48,19 @@ Hue value of the eyes, only expressed if the eye type locus is not homo wildtype
 
 **Gill EP Locus**
 * **Extra Pigment** - EP - dominant allele that allows the axolotl to express colorful hues through their natural pigments.
-* **Green/Glow Fluorescent Protein **- GFP - dominant allele that allows axolotls to express colorful hues through their natural pigments and glow like glow squids. Recessive to EP.
+* **Green/Glow Fluorescent Protein** - GFP - dominant allele that allows axolotls to express colorful hues through their natural pigments and glow like glow squids. Recessive to EP.
 
 **Gill Color Locus** - co-dominant gene, the expressed color will be a mix of the carried gill color alleles as long as gill EP or GFP is present, allowing for different color combinations. I won't describe all the combinations here because there are a lot... like over 256 color combos.
-* **Natural **- + - natural, wild pink gills
+* **Natural** - + - natural, wild pink gills
 * **White** - Whi 
 * **Light Gray** - LGr 
 * **Gray** - Gr 
 * **Black** - Bla
-* **Brown **- Br 
+* **Brown** - Br 
 * **Pink** - Pi 
 * **Red** - Red 
 * **Orange** - Ora 
-* **Yellow **- Yel 
+* **Yellow** - Yel 
 * **Lime** - Lim 
 * **Green** - Gre
 * **Cyan** - Cya
