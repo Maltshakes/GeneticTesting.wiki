@@ -29,7 +29,7 @@ _A "+" is shorthand for the wildtype allele_
 * **Off-White** - Ow - 
 * **White** - Wh - has strong red inhibition
 
-**Rufousing** 
+**Rufousing** -
 The range of the red pigment expressed, which is controlled by polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red pigment possible and max being the highest amount possible. 
 
 **Mealy** - M - dominant allele that adds a white ring around the nose, males also show white back spots. Some genes suppress expression of mealy.
@@ -46,7 +46,7 @@ The range of the red pigment expressed, which is controlled by polygenes. This r
 * **Turkish** - PT - an incomplete dominant allele for white spots that covers almost all of the body. The nose and toes are usually left pigmented and pigment may remain on the face, ears, and most of the legs. Sheep that are heterozygous for this gene have much less white spots making them about 50% spotted. 
 * **Persian** - P - a recessive allele that covers the body in a white spot from back to front. The extent of Persian's spread is affected by the white spot expansion gene.
 
-**White Spot Expansion**
+**White Spot Expansion** -
 Determines the extent of the Persian gene's spread. Lower white is more dominant.
 
 **Roan** - Rn - a dominant allele that dilutes the entire body to a creamy white. It is homozygous lethal, any lambs with two copies will die at birth.
