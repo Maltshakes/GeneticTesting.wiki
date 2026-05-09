@@ -1,5 +1,7 @@
 ### Color Genes
 
+_A "+" is shorthand for the wildtype allele_
+
 **Extension**
 * **Dominant Black** - D -
 * **Red** - e -
