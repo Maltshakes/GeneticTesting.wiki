@@ -11,13 +11,13 @@ _A '+' is shorthand for the wildtype allele_
 
 **Leucistic** - d - recessive allele that removes natural pigment and turns the axolotl white. When combined with albino, axolotls will be white with pink eyes.
 
-**Splash Locus**
+**Splash**
 * **Whitebelly** - Wh - recessive allele that adds a white pattern that extends from the axolotl's stomach. Dominant over piebald.
 * **Piebald** - Pi - recessive allele that adds an irregular and highly variable white pattern. 
 
 **Splash Expansion** - controls the amount of splash markings present on the body. Uses custom formula of ((first number + second number)-2)*0.3. Remove any decimal points to get a whole number from 0-4. 0 being the lowest expression, 2 = medium, and 4 or higher being the highest expression.
 
-**Speck Factor Locus**
+**Speck Factor**
 * **No Speckling** - ns - recessive allele that gives splash genes a crisp, clean edge.
 * **Hard Speckling** - Hs - allele that has some leakage on the edges of the splash marking, dominant over no speckling.
 * **Soft Speckling** - SP - allele that has excessive leakage on the edges of the splash markings, dominant over the other factors.
@@ -35,7 +35,7 @@ Extra Pigment genes allow the axolotls to express colorful hue genes besides the
 **Body Color**
 Hue value of the body, only expressed if the body EP locus is not homo wildtype.
 
-**Eye Type Locus** - These are all incomplete dominant alleles that affects the saturation of the eye color. They can be mixed for varying effect levels.
+**Eye Type** - These are all incomplete dominant alleles that affects the saturation of the eye color. They can be mixed for varying effect levels.
 * **Wildtype** - + - alleles suppress clear expression of hue color genes. 
 * **Dark Eyes** - D - alleles cause dark colored eyes.
 * **Pigmented Eyes** - P - alleles cause very saturated, pigmented eyes.
@@ -46,11 +46,11 @@ Hue value of the body, only expressed if the body EP locus is not homo wildtype.
 **Eye Color**
 Hue value of the eyes, only expressed if the eye type locus is not homo wildtype.
 
-**Gill EP Locus**
+**Gill EP**
 * **Extra Pigment** - EP - dominant allele that allows the axolotl to express colorful hues with their natural pigments as a base.
 * **Green/Glow Fluorescent Protein** - GFP - dominant allele that allows axolotls to express colorful hues with their natural pigments as a base and glow like glow squids. Recessive to EP.
 
-**Gill Color Locus** - has incomplete dominant alleles. The expressed color will be a mix of the carried gill color alleles as long as gill EP or GFP is present, allowing for different color combinations. I won't describe all the combinations here because there are a lot... like over 256 color combos.
+**Gill Color** - has incomplete dominant alleles. The expressed color will be a mix of the carried gill color alleles as long as gill EP or GFP is present, allowing for different color combinations. I won't describe all the combinations here because there are a lot... like over 256 color combos.
 * **Natural** - + - natural, wild pink gills
 * **White** - Whi 
 * **Light Gray** - LGr 
