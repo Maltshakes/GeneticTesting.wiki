@@ -3,7 +3,7 @@ The Genetic Animals mod adds genetics to vanilla animals, making each animal uni
 To receive a summary about a particular GA animal's genetics, use a vanilla book on them. The documentation in this wiki will help you understand more specifics about the genes your animals possess. 
 
 Common Terminology:
-* Gene - A specific segment of an animal's DNA, which is made up of a pair of alleles that determine what traits are expressed.
+* Gene - A specific segment of an animal's DNA, which is made up of at least two alleles that determine what traits are expressed.
 * Allele - The different expressions possible for a gene. Some genes are only known to have two different alleles, but others can have up to 11 or more. Specific alleles are referenced in the book with short letter sequences, the full name can be found on the relevant wiki page.
 * Recessive - An allele that requires two copies to be able to be expressed. Usually uses lowercase letters when mentioned in the gene book.
 * Dominant - An allele that only requires one copy to be able to be expressed. Usually uses uppercase letters when mentioned in the gene book.
