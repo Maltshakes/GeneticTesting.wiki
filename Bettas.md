@@ -31,8 +31,12 @@ The extent of the masked iridescence spread expressed, which is controlled by po
 To be continued...
 
 
+***
+
 ### Other Body Traits
 Testing coming in future update
+
+***
 
 ### Production Genes
 Testing coming in future update
