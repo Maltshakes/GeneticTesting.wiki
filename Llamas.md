@@ -1,5 +1,28 @@
 ### Color Genes
 
+_A "+" is shorthand for the wildtype allele_
+
+**Extension**
+* **Dom Black** - D - dominant allele that results in an all black llama. Dominant over other extension genes, as well as over the agouti genes.
+* **Self** - e - dominant allele that results in a tan colored llama. Dominant over wildtype extension and the agouti genes.
+
+**Agouti**
+* **Pale Shaded Fawn** - pf - dominant allele that results in a coat where the tan has been diluted to a pale yellow. Dominant over other agoutis. 
+* **Bay** - A - recessive allele that results in an all brown llama.
+* **Black Trimmed Red** - r - recessive allele that makes the coat look like a darker wildtype coat, where the tan is now red and the white now gray.
+* **Mahogany** - m - recessive allele that results in an all dark red llama.
+* **Black and Tan** - t - recessive allele that results in a black llama with tan undersides.
+* **Recessive Black** - a - recessive allele that results in a coat that looks the same as dominant black.
+
+**Dominant White** - Wh - dominant allele that results in an all white coat.
+
+**Roan** - Rn - dominant allele that causes a white frosted effect on colored coats.
+
+**Piebald** - s - recessive allele that causes unpigmented (white) body sections. 
+
+**Tuxedo** - Tu - dominant allele that causes white markings that typically appear on the face, neck, chest, and lower legs. 
+
+
 ### Other Body Traits
 Testing coming in future update
 
