@@ -19,10 +19,10 @@ _A "+" is shorthand for the wildtype allele_
 **Golden** - The range of yellow pigment present, which is controlled by polygenes. This range is summarized on a scale of... 
 
 **Countershaded**
-* **Non-countershaded** - nc - 
-* **Crisp-countershaded** - cc - 
 * **Countershaded** - + - 
+* **Crisp-countershaded** - cc - 
 * **Scale-countershaded** - sc - 
+* **Non-countershaded** - nc - 
 
 **Tortishell** - to - 
 
