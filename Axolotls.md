@@ -1,0 +1,70 @@
+### Axolotl Color Genes
+_A '+' is shorthand for the wildtype allele_
+
+**Albino** - a - recessive allele that removes all black pigment.
+
+**Axanthic** - ax - recessive allele that removes all yellow pigment.
+
+**Melano** - m - recessive allele that removes all iridescent pigment (iridescent pigment does not show yet in the mod).
+
+**Copper** - c - recessive allele that turns all dark/black pigment to a copper/brown pigment.
+
+**Leucistic** - d - recessive allele that turns the axolotl white. When combined with albino, axolotls will be white with pink eyes.
+
+**Splash Locus**
+* **Whitebelly** - Wh - recessive allele that adds a white pattern that extends from the axolotl's stomach. Dominant over piebald.
+* **Piebald** - Pi - recessive allele that adds an irregular and highly variable white pattern. 
+
+**Splash Expansion** - controls the amount of splash markings present on the body. Uses custom formula of ((first number + second number)-2)*0.3. Remove any decimal points to get a whole number from 0-4. 0 being the lowest expression, 2 = medium, and 4 or higher being the highest expression.
+
+**Speck Factor Locus**
+* **No Speckling** - ns - recessive allele that gives splash genes a crisp, clean edge.
+* **Hard Speckling** - Hs - allele that has some leakage on the edges of the splash marking, dominant over no speckling.
+* **Soft Speckling** - SP - allele that has excessive leakage on the edges of the splash markings, dominant over the other factors.
+
+**Cheekspots** - CS - a dominant allele that adds a round cheek marking to the axolotl's face. The color of the cheeks are the same as the axolotl's gills.
+
+**Extra Pigments**
+Extra Pigment genes allow the axolotls to express colorful hue genes. The expressed hue of an axolotl is precisely between the hue of its inherited hue genes on a hue circle, and if the hues are very different the expressed hue will become lighter and lighter, allowing for pastel colors. Hues that are exactly opposite each other will cause the axolotl to express white coloration.
+
+**Body EP**
+* **Wildtype **- + - recessive allele that suppresses expression of colorful hues but allows natural pigments.
+* **Extra Pigment** - EP - dominant allele that allows the axolotl to express colorful hues through their natural pigments.
+* **Green/Glow Fluorescent Protein **- GFP - dominant allele that allows axolotls to express colorful hues through their natural pigments and glow like glow squids. Recessive to EP.
+
+**Body Color**
+Hue value of the body, only expressed if the body EP locus is not homo wildtype.
+
+**Eye Type Locus** - co-dominant gene that affects the saturation of the eye color. They can be mixed for varying effect levels.
+* **Wildtype** - + - alleles suppress clear expression of hue color genes. 
+* **Dark Eyes** - D - alleles cause dark colored eyes.
+* **Pigmented Eyes** - P - alleles cause very saturated, pigmented eyes.
+* **Light Eyes **- L - alleles cause very light and saturated eyes.
+* **Pastel Eyes** - Ps - alleles cause light, medium saturated eyes.
+* **Green/Glow Fluorescent Protein** - GFP - allele causes very saturated, glowing eyes. Each allele adds more glow.
+
+**Eye Color**
+Hue value of the eyes, only expressed if the eye type locus is not homo wildtype.
+
+**Gill EP Locus**
+* **Extra Pigment** - EP - dominant allele that allows the axolotl to express colorful hues through their natural pigments.
+* **Green/Glow Fluorescent Protein **- GFP - dominant allele that allows axolotls to express colorful hues through their natural pigments and glow like glow squids. Recessive to EP.
+
+**Gill Color Locus** - co-dominant gene, the expressed color will be a mix of the carried gill color alleles as long as gill EP or GFP is present, allowing for different color combinations. I won't describe all the combinations here because there are a lot... like over 256 color combos.
+* **Natural **- + - natural, wild pink gills
+* **White** - Whi 
+* **Light Gray** - LGr 
+* **Gray** - Gr 
+* **Black** - Bla
+* **Brown **- Br 
+* **Pink** - Pi 
+* **Red** - Red 
+* **Orange** - Ora 
+* **Yellow **- Yel 
+* **Lime** - Lim 
+* **Green** - Gre
+* **Cyan** - Cya
+* **Light Blue** - LBl
+* **Blue** - Blu
+* **Purple** - Pur
+* **Magenta** - Mag 
