@@ -4,7 +4,7 @@ To receive a summary about a particular GA animal's genetics, use a vanilla book
 
 Common Terminology:
 * Gene - A specific segment of an animal's DNA, which is made up of at least two alleles that determine what traits are expressed.
-* Allele - The different mutations possible for a gene. Some genes are only known to have two different alleles, but others can have up to 11 or more. Specific alleles are referenced in the book with short letter sequences, the full name can be found on the relevant wiki page.
+* Allele - The different mutations possible for a gene. Some genes are only known to have two different alleles, but some animals in the mod have more than 15. Specific alleles are referenced in the book with short letter sequences, the full name can be found on the relevant wiki page.
 * Recessive - An allele that requires two copies to be able to be expressed. Usually uses lowercase letters when mentioned in the gene book.
 * Dominant - An allele that only requires one copy to be able to be expressed. Usually uses uppercase letters when mentioned in the gene book.
 * Co-dominant - An allele that does not dominate the other, different allele, but instead expresses along with the other allele. (eg. red allele + white allele = red and white expression).
