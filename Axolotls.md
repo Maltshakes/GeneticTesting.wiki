@@ -1,4 +1,4 @@
-### Axolotl Color Genes
+###Color Genes
 _A '+' is shorthand for the wildtype allele_
 
 **Albino** - a - recessive allele that removes all natural black pigment.
