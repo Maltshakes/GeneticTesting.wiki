@@ -23,8 +23,12 @@ _A "+" is shorthand for the wildtype allele_
 **Tuxedo** - Tu - dominant allele that causes white markings that typically appear on the face, neck, chest, and lower legs. 
 
 
+***
+
 ### Other Body Traits
 Testing coming in future update
+
+***
 
 ### Production Genes
 Testing coming in future update
