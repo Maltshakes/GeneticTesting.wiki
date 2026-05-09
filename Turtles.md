@@ -8,7 +8,7 @@ _A "+" is shorthand for the wildtype allele_
 
 **Melanized** - m - incomplete dominant allele that darkens the turtle with each copy present.
 
-**Green Pigment** - 
+**Green Pigment** -
 
 **Melanin Pigment** - 
 
@@ -27,6 +27,12 @@ _A "+" is shorthand for the wildtype allele_
 **Tortishell** - to - 
 
 **Pattern**
+* **Wildtype** - + -
+* **Solid** -  - dominant allele, also known as all pattern.
+* **Flame** -  - recessive allele
+* **Patternless** - - recessive allele
+
+**Solid Modifier**
 * **Scale** - s - 
 * **Clown** - c - 
 
