@@ -5,7 +5,7 @@ _A '+' is shorthand for the wildtype allele_
 
 **Axanthic** - ax - recessive allele that removes all natural yellow pigment.
 
-**Melano** - m - recessive allele that removes all natural iridescent pigment (iridescent pigment does not show yet in the mod, this mostly darkens the axolotl).
+**Melano** - m - recessive allele that removes all natural iridescent pigment (iridescent pigment does not show yet in the mod, so this allele mostly just darkens the axolotl's natural pigment).
 
 **Copper** - c - recessive allele that turns all natural dark/black pigment to a copper/brown pigment.
 
