@@ -30,8 +30,12 @@ _A "+" is shorthand for the wildtype allele_
 **Vienna** - v - incomplete dominant allele that causes various small white markings and occasionally light blue eyes when there is one copy. Two copies results in a white rabbit with light blue eyes. Also referred to as blue-eyed white. 
 
 
+***
+
 ### Other Body Traits
 Testing coming in future update
+
+***
 
 ### Production Genes
 Testing coming in future update
