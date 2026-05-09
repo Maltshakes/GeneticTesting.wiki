@@ -50,7 +50,7 @@ Hue value of the eyes, only expressed if the eye type locus is not homo wildtype
 * **Extra Pigment** - EP - dominant allele that allows the axolotl to express colorful hues with their natural pigments as a base.
 * **Green/Glow Fluorescent Protein** - GFP - dominant allele that allows axolotls to express colorful hues with their natural pigments as a base and glow like glow squids. Recessive to EP.
 
-**Gill Color Locus** - has co-dominant alleles. The expressed color will be a mix of the carried gill color alleles as long as gill EP or GFP is present, allowing for different color combinations. I won't describe all the combinations here because there are a lot... like over 256 color combos.
+**Gill Color Locus** - has incomplete dominant alleles. The expressed color will be a mix of the carried gill color alleles as long as gill EP or GFP is present, allowing for different color combinations. I won't describe all the combinations here because there are a lot... like over 256 color combos.
 * **Natural** - + - natural, wild pink gills
 * **White** - Whi 
 * **Light Gray** - LGr 
