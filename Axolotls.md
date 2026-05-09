@@ -15,12 +15,12 @@ _A '+' is shorthand for the wildtype allele_
 * **Whitebelly** - Wh - recessive allele that adds a white pattern that extends from the axolotl's stomach. Dominant over piebald.
 * **Piebald** - Pi - recessive allele that adds an irregular and highly variable white pattern. 
 
-**Splash Expansion** - controls the amount of splash markings present on the body. Uses custom formula of ((first number + second number)-2)*0.3. Remove any decimal points to get a whole number from 0-4. 0 being the lowest expression, 2 = medium, and 4 or higher being the highest expression.
+**Splash Expansion** - controls the amount of splash markings present on the body, only expresses if the axolotl has splash. Uses custom formula of ((first number + second number)-2)*0.3. Remove any decimal points to get a whole number from 0-4. 0 being the lowest expression, 2 = medium, and 4 or higher being the highest expression.
 
 **Speck Factor**
-* **No Speckling** - ns - recessive allele that gives splash genes a crisp, clean edge.
-* **Hard Speckling** - Hs - allele that has some leakage on the edges of the splash marking, dominant over no speckling.
-* **Soft Speckling** - SP - allele that has excessive leakage on the edges of the splash markings, dominant over the other factors.
+* **No Speckling** - ns - recessive allele that gives any expressed splash genes a crisp, clean edge.
+* **Hard Speckling** - Hs - allele that has some leakage on the edges of any expressed splash marking, dominant over no speckling.
+* **Soft Speckling** - SP - allele that has excessive leakage on the edges of any expressed splash markings, dominant over the other factors.
 
 **Cheekspots** - CS - a dominant allele that adds a round cheek marking to the axolotl's face. The color of the cheeks are the same as the axolotl's gills.
 
