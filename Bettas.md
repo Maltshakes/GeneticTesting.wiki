@@ -23,15 +23,56 @@ The extent of the iridescence on the fins, which is controlled by polygenes. Thi
 **Iridescence Rims Level**
 The extent to which the iridescence rims expand over the fins and tail, which is controlled by polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence rims possible and Max being the most possible.
 
-**Full Iridescence Spread** - Si - dominant allele that expands blue color to most, if not all, of the fish (except the head). Can cover other iridescence genes.
-
 **Masked Iridescence** - M - dominant allele that only expresses when a betta has full spread. Extends blue color to the head. The extent of the spread is controlled by masked iridescence area polygenes.
 
 **Masked Iridescence Area** -
 The extent of the masked iridescence spread expressed, which is controlled by polygenes. This extent is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of masked iridescence area possible and max being the highest amount possible. 
 
-To be continued...
+**Iridescence Intensity** - scale...
 
+**Melano Black** - m -
+
+**Laced Black** - fb - 
+
+**Cambodian** - c -
+
+**Extended Red** - Er - 
+
+**Blonde** - b -
+
+**Metallic** - nm -
+
+**Red Mask** - R -
+
+**Bloodred** - BR -
+
+**Extended Bloodred** - BR -
+
+**Bloodred Mask** - BR
+
+**Opaque** - Op - 
+
+**Non Red**
+* **Yellow** - nr1 -
+* **Orange** - nr2 - 
+
+**Iridescence Spread** - Si - dominant allele that expands blue color to most, if not all, of the fish (except the head).
+
+**Butterfly** - B -
+
+**Butterfly Level** - scale...
+
+**Marble**
+* **Marble** - mb -
+* **Vanda** - v -
+
+**Red Marble Size**
+
+**Red Marble Quality**
+
+**Red Marble Area**
+ 
+to be continued...
 
 ***
 
