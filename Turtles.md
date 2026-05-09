@@ -41,8 +41,12 @@ _A "+" is shorthand for the wildtype allele_
 **Speckled** - sp - recessive allele that causes any expressed piebald markings to become more speckled.
 
 
+***
+
 ### Other Body Traits
 Testing coming in future update
+
+***
 
 ### Production Genes
 Testing coming in future update
