@@ -53,9 +53,9 @@ _A "+" is shorthand for the wildtype allele_
 * **Legacy Tuxedo** - LT -
 
 **White Extension**
-* **Undermarked** -  -
+* **Undermarked** - mi -
 * **Medium** - 0 -
-* **Overmarked** -  -
+* **Overmarked** - pl -
 
 **MITF** - H - 
 
