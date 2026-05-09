@@ -54,8 +54,12 @@ Determines the extent of the Persian gene's spread. Lower white is more dominant
 **Ticking** - Ti - dominant allele that causes small holes to occur on most white patterns. It is visible on white patterns such as piebald, roan and the pigmented head genes. Not visible on lambs. 
 
 
+***
+
 ### Other Body Traits
 Testing coming in future update
+
+***
 
 ### Production Genes
 Testing coming in future update
