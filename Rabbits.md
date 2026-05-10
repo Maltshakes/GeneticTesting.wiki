@@ -5,7 +5,7 @@ _A "+" is shorthand for the wildtype allele_
 **Extension**
 * **Steel** - S - incomplete dominant allele that gives a darker coat with each copy of the allele.
 * **Brindle** - j - recessive allele that gives a red and black coloration. Also referred to as tri-color or harlequin.
-* **Recessive Red** - e - recessive allele that gives a red coat with black points on the nose, ears, and feet.
+* **Recessive Red** - e - recessive allele that gives a mostly red coat.
 
 **Agouti**
 * **Tan** - t - recessive allele that gives a black coat with brown undersides. Also referred to as otter.
@@ -17,7 +17,7 @@ _A "+" is shorthand for the wildtype allele_
 * **Himalayan** - h - recessive allele that removes most coat pigment, leaving colored points on the feet, nose, and ears. Also referred to as Californian.
 * **Albino** - c - recessive allele that removes coat pigment, resulting in a white rabbit with red eyes. Also referred to as red-eyed white.
 
-**Chocolate** - b - recessive allele that dilutes black to a light brown.
+**Chocolate** - b - recessive allele that changes pigment production from black to a light brown.
 
 **Dilute** - d - recessive allele that dilutes black to a light gray. Also causes dark blue eyes.
 
