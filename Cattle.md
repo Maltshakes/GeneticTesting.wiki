@@ -28,7 +28,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 * **Simmental** - S - incomplete dominant allele that dilutes black to dark brown and red to light brown. Stronger effect with two copies which leads to more grey coloration.
 * **Charolois** - C - incomplete dominant allele that dilutes black to light gray and red to light cream. Stronger effect with two copies which leads to a white/off-white coloration.
 
-**Dun** - D - incomplete dominant allele that removes red pigment. One copy changes red to light brown and two changes it to white. Also known as chinchilla.
+**Dun** - D - incomplete dominant allele that removes red pigment. One copy changes red to light brown and two changes it to white.
 
 **Chocolate** - c - recessive allele that turns black to a shade of chocolate brown. Also known as Dexter Dun.
 
