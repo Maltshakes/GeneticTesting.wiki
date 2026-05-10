@@ -2,7 +2,7 @@
 
 _A "+" is shorthand for the wildtype allele_
 
-Mooshrooms and mooblooms share the same genetics as cows, except the colors are changed. If you shear a mooshroom or moobloom they were be converted into a normal cow with the same genetics. The two base colors for cattle, unaffected by dilutes, are red and black. 
+Mooshrooms and mooblooms share the same genetics as cows, except the colors are changed. If you shear a mooshroom or moobloom they will be converted into a normal cow with the same genetics. The two base colors for cattle, unaffected by dilutes, are red and black. 
 * For red mooshrooms, black is still black, but red is now a more vibrant red.
 * For brown mooshrooms, black is now dark brown, and red is light brown.  
 * For mooblooms, black is changed to dark green and red is changed to yellow.
@@ -32,42 +32,40 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 
 **Chocolate** - c - recessive allele that turns black to a shade of chocolate brown. Also known as Dexter Dun.
 
-**Mealy**
-* **No Nose Ring** - NM - 
-* **Mealy** - m - 
+**Mealy** - m - recessive allele adds a white nose ring and red dorsal stripe.
 
-**Eelstripe** - eel -
+**Eelstripe** - eel - dominant allele that only expresses if mealy is expressed. Dilutes the dorsal stripe to gray.
 
-**Rufousing** - scale...
+**Rufousing** - The range of the red pigment expressed, which is controlled by polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red pigment possible and max being the highest amount possible.
 
-**Red Shading** - scale...
+**Red Shading** - The darkness of the red pigment expressed, which is controlled by polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red pigment possible and max being the highest amount possible.
 
-**Sootiness** - scale...
+**Sootiness** - The sootiness of black expressed, which causes black markings to be expanded. Controlled by polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red pigment possible and max being the highest amount possible.
 
-**Roan** - Rn -
+**Roan** - Rn - incomplete dominant allele that gives a mixture of colored and white hairs, with more white hairs concentrated around the rump. Two copies leads to a completely white cow. 
 
-**Speckled** - P -
+**Speckled** - P - incomplete dominant allele that gives small spots of white markings that originate from the rump. Two copies leads to a nearly completely white cow with color still showing around the ears, eyes, and feet.
 
 **White Face**
-* **Hereford** - H -
-* **Piebald** - p -
-* **Pinzgauer** - P -
+* **Hereford** - H - incomplete dominant allele that adds a white mask and socks. With two copies the belly also becomes white.
+* **Pinzgauer** - P - dominant allele that adds a line of white along the back and underbelly. The size of the white line is controlled by the pinzgauer extension gene.
+* **Piebald** - pi - recessive allele that causes unpigmented (white) body sections.
 
 **Pinzguaer Extension**
-* **Plus Spots** - pl -
-* **Normal** - 0 -
-* **Minus Spots** - mi -
+* **Plus Spots** - pl - recessive allele that widens the white line.
+* **Normal** - 0 - dominant allele that leaves the white line unchanged.
+* **Minus Spots** - mi - recessive allele that narrows the white line.
 
-**Colorsided** - CS -
+**Colorsided** - CS - a dominant allele that adds a white coat pattern, present on the back and belly.
 
-**Belted** - Be -
+**Belted** - Be - a dominant allele that adds a white stripe across the body. 
 
-**Blaze** - Bl -
+**Blaze** - Bl - incomplete dominant allele that adds a white marking to the face. Two copies leads to a fully white head.
 
-**Legacy Belted**
-* **Legacy Belted** - LBe -
-* **Legacy Blaze** - LBl -
-* **Legacy Brockling** - LBr -
+**Legacy Belted** - legacy gene that no longer spawns, only present in cows that are from older saves.
+* **Legacy Belted** - LBe - dominant allele
+* **Legacy Blaze** - LBl - dominant allele
+* **Legacy Brockling** - LBr - 
 
 
 ***
