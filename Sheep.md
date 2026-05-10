@@ -4,6 +4,7 @@ _A "+" is shorthand for the wildtype allele_
 
 **Extension**
 * **Dominant Black** - D - dominant allele that is also dominant over all other extension alleles. Results in an all black sheep.
+* **Wildtype** - + - dominant allele that gives a wildtype appearance.
 * **Recessive Red** - e - recessive allele that dilutes black pigment to a reddish brown color.
 
 **Agouti**
