@@ -1,4 +1,4 @@
-_Bettas are only available if you have the Genetic Bettas add-on installed_
+_Bettas are only available if you have the [Genetic Bettas](https://www.curseforge.com/minecraft/mc-mods/genetic-bettas) add-on installed_
 
 ### Color Genes
 
