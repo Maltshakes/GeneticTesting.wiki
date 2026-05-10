@@ -5,14 +5,17 @@ _A "+" is shorthand for the wildtype allele_
 **Extension**
 * **Dominant Black (MCR1)** - D1 -
 * **Dominant Black (MCR2)** - D2 -
+* **Wildtype** - + -
 * **Partial Extension** - p -
 * **Red** - e -
 
 **Agouti**
+* **Agouti** - + -
+* **Legacy Brown** - B - 
 * **Whitebelly** - w -
 * **Swallowbelly** - s -
 * **Non-Agouti** - a -
-* **Legacy Brown** - B -
+
 
 **Chinchilla** - CH -
 
