@@ -7,7 +7,7 @@ _A "+" is shorthand for the wildtype allele_
 * **Self** - e - dominant allele that results in an all tan llama. Dominant over wildtype extension and the agouti genes.
 
 **Agouti**
-* **Pale Shaded Fawn** - pf - dominant allele that results in a coat where the tan has been diluted to a pale yellow. Dominant over other agoutis. 
+* **Pale Shaded Fawn** - PF - dominant allele that results in a coat where the tan has been diluted to a pale yellow. Dominant over other agoutis. 
 * **Bay** - A - recessive allele that results in an all brown llama.
 * **Black Trimmed Red** - r - recessive allele that makes the coat look like a darker wildtype coat, where the tan is now red and the white now gray.
 * **Mahogany** - m - recessive allele that results in an all dark red llama.
