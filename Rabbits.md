@@ -15,7 +15,7 @@ _A "+" is shorthand for the wildtype allele_
 
 **Color**
 * **Dark Chinchilla** - chd - recessive allele that dilutes brown to gray.
-* **Light Chinchilla** - chl - incomplete dominant allele that removes brown pigments and creates a shaded, silvery color. Recessive to wildtype and dark chinchilla, but dominant over himalayan and albino. Also referred to as sable.
+* **Light Chinchilla** - chl - recessive allele that removes brown pigments and creates a shaded, silvery color. Recessive to wildtype and dark chinchilla, but dominant over himalayan and albino. Also referred to as sable.
 * **Himalayan** - h - recessive allele that removes most coat pigment, leaving colored points on the feet, nose, and ears. Also referred to as Californian.
 * **Albino** - c - recessive allele that removes coat pigment, resulting in a white rabbit with red eyes. Also referred to as red-eyed white.
 
