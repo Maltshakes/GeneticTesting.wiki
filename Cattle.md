@@ -11,7 +11,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 * **Dominant Black** - D - most dominant allele on Extension, gives the cow a pure black coat, even covering mealy.
 * **Masked** - M - dominant allele that only expresses if the cow has whitebelly or fawn.
 * **Black-Red** - BR - dominant allele, calf is born red and turns solid black as they mature.
-* **Wildtype** - + - dominant allele that gives the wildtype appearance.
+* **Wildtype** - + - dominant allele that gives the wildtype appearance if agouti is also wildtype.
 * **Red** - e - most recessive allele on extension, gives the cow a solid red coat.
 
 **Agouti**
