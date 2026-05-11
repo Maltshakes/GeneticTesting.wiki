@@ -43,14 +43,14 @@ The range of the red pigment expressed, which is controlled by 8 polygenes. This
 **Piebald** - pi - recessive allele that causes unpigmented (white) body sections.
 
 **Pigmented Head**
-* **Afghan Lethal** - AFL - a dominant allele for white spots that turns nearly the entire sheep white. It is homozygous lethal, any lambs with two copies will die at birth. A sheep with AFL and PT will be born fully white.
+* **Afghan Lethal** - AFL - an incomplete dominant allele for white spots that turns nearly the entire sheep white. It is homozygous lethal, any lambs with two copies will die at birth. A sheep with het AFL/het PT or het AFL/het p will be born fully white.
 * **Turkish** - PT - an incomplete dominant allele for white spots that covers almost all of the body. The nose and toes are usually left pigmented and pigment may remain on the face, ears, and most of the legs. Sheep that are heterozygous for this gene have much less white spots making them about 50% spotted. 
-* **Persian** - P - a recessive allele that covers the body in a white spot from back to front. The extent of Persian's spread is affected by the white spot expansion gene.
+* **Persian** - p - a recessive allele that covers the body in a white spot from back to front. The extent of Persian's spread is affected by the white spot expansion gene. 
 
 **White Spot Expansion** -
 Determines the extent of the Persian gene's spread. Lower white is more dominant.
 
-**Roan** - Rn - a dominant allele that dilutes the entire body to a creamy white. It is homozygous lethal, any lambs with two copies will die at birth.
+**Roan** - Rn - an incomplete dominant allele that dilutes the entire body to a creamy white. It is homozygous lethal, any lambs with two copies will die at birth.
 
 **Ticking** - Ti - dominant allele that causes small holes to occur on most white patterns. It is visible on white patterns such as piebald, roan and the pigmented head genes. Not visible on lambs. 
 
