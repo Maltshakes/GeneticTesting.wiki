@@ -9,6 +9,8 @@ Common Terminology:
 * Dominant - An allele that only requires one copy to be able to be expressed. Usually uses uppercase letters when mentioned in the gene book.
 * Co-dominant - An allele that does not dominate the other, different allele, but instead expresses along with the other allele. (eg. red allele + white allele = red and white expression).
 * Incomplete dominant - An allele that blends with the other, different allele. (eg. red allele + white allele = pink expression).
+* Homo / Homozygous - refers to having two of the same alleles of a specific gene.
+* Het / Heterozygous - refers to having two different alleles of a specific gene.
 
 ***
 
