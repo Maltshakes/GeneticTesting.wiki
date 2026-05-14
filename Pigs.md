@@ -56,7 +56,7 @@ _A "+" is shorthand for the wildtype allele_
 **MITF** - H - a dominant allele that adds a white marking to the underside of the pig. Also known as Hereford or Splash.
 
 **White Extension** (only effects expressed tuxedo, belted, patch, splash, and white point genes)
-* **Undermarked** - mi - recessive allele that reduces the spread of white markings.
+* **Undermarked** - MI - dominant allele that reduces the spread of white markings, most dominant of the alleles.
 * **Medium** - 0 - dominant allele that gives the normal appearance for white markings.
 * **Overmarked** - pl - recessive allele that increases the spread of white markings.
 
