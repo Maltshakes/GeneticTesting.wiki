@@ -50,7 +50,7 @@ _A "+" is shorthand for the wildtype allele_
 * **Legacy Dom White** - LI - incomplete dominant allele that gave blue eyes if het, and produced a solid white pig if homo. Does not spawn anymore.
 
 **White Points**
-* **White Points** - be - a recessive allele that resembles a less intense tuxedo. 
+* **White Points** - be - a recessive allele that resembles a less intense tuxedo, adding white markings to the feet and face. 
 * **Legacy Tuxedo** - LT - a dominant allele for an older version of tuxedo that no longer spawns.
 
 **White Extension**
