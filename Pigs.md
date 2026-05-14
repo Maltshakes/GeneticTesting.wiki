@@ -53,12 +53,12 @@ _A "+" is shorthand for the wildtype allele_
 * **White Points** - be - a recessive allele that resembles a less intense tuxedo, adding white markings to the feet and face. 
 * **Legacy Tuxedo** - LT - a dominant allele for an older version of tuxedo that no longer spawns.
 
-**White Extension**
-* **Undermarked** - mi - recessive allele that reduces the spread of white markings like splash and tuxedo.
-* **Medium** - 0 - dominant allele that gives the normal appearance for white markings like splash and tuxedo.
-* **Overmarked** - pl - recessive allele that increases the spread of white markings like splash and tuxedo.
-
 **MITF** - H - a dominant allele that adds a white marking to the underside of the pig. Also known as Hereford or Splash.
+
+**White Extension** (only effects expressed tuxedo, belted, patch, splash, and white point genes)
+* **Undermarked** - mi - recessive allele that reduces the spread of white markings.
+* **Medium** - 0 - dominant allele that gives the normal appearance for white markings.
+* **Overmarked** - pl - recessive allele that increases the spread of white markings.
 
 **Blue Eyes** - blu - recessive allele that gives one blue eye if het, and two blue eyes if homo.
 
