@@ -2,13 +2,13 @@
 
 _A "+" is shorthand for the wildtype allele_
 
-**Extension**
+**Extension** (listed in order of dominance)
 * **Steel** - S - incomplete dominant allele that gives a darker coat with each copy of the allele.
 * **Wildtype** - + - dominant allele that gives the wildtype appearance.
 * **Brindle** - j - recessive allele that gives a red and black coloration. Also referred to as tri-color or harlequin.
 * **Recessive Red** - e - recessive allele that gives a mostly red coat.
 
-**Agouti**
+**Agouti** (listed in order of dominance)
 * **Agouti** - + - dominant allele that gives the wildtype appearance.
 * **Tan** - t - recessive allele that gives a black coat with brown undersides. Also referred to as otter.
 * **Self** - a - recessive allele that gives a black coat.
