@@ -24,11 +24,11 @@ _A "+" is shorthand for the wildtype allele_
 
 **Red Inhibitor** - co-dominant alleles that combine to inhibit the expression of red coloring. A dominant white sheep without red inhibitor mutations is a brown/tan sheep but a dominant white sheep with strong red inhibitors is a white sheep. This is why Dominant White can also be called Dominant Tan.
 * **Wildtype** - + - no red inhibition.
-* **Darker** - Da - most dominant allele, has weak red inhibition
-* **Tan** - Ta - 
-* **Cream** - Cr - 
-* **Off-White** - Ow - 
-* **White** - Wh - has strong red inhibition
+* **Darker** - Da - most dominant allele, has the weakest red inhibition
+* **Tan** - Ta 
+* **Cream** - Cr 
+* **Off-White** - Ow 
+* **White** - Wh - has the strongest red inhibition
 
 **Rufousing** -
 The range of the red pigment expressed, which is controlled by 8 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red pigment possible and max being the highest amount possible. 
