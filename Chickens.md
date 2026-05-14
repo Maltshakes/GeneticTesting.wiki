@@ -14,7 +14,7 @@ _Males carry two alleles for each gene, while females carry only one. In the mod
 
 **Barred** - b - recessive allele
 
-**Fibromelanin Suppressor** - D - dominant allele 
+**Fibromelanin Suppressor** - F - dominant allele 
 
 
 = **Autosomal Genes** =
