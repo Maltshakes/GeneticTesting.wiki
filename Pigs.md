@@ -32,11 +32,11 @@ _A "+" is shorthand for the wildtype allele_
 
 **Wideband** - w - recessive allele that pushes the black pigment all to the tip of the hair and minimizes the expression of black while making the hairs primarily red.
 
-**Rufousing** - scale...
+**Rufousing** - The range of the red pigment expressed, which is controlled by 28 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red pigment possible and max being the highest amount possible.
 
-**Darkness** - scale...
+**Darkness** - The range of the pigment darkener expressed, which is controlled by 8 polygenes. This range is summarized on a scale of Min - Near Min - Low - Med-Low - Medium - Med-High - High - Near Max - Max, with Min being the least amount of darkness possible and max being the highest amount possible.
 
-**Desaturation** - scale...
+**Desaturation** - The range of pigment desaturation expressed, which subtly changes coloration by dulling it, and is controlled by 10 polygenes. This range is summarized on a scale of Min - Near Min - Low - Med-Low - Medium - Med-High - High - Near Max - Max, with Min being the least amount of dullness possible and max being the highest amount possible.
 
 **KIT**
 * **Belted** - Be - 
