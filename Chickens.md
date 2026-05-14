@@ -2,7 +2,7 @@
 
 _A "+" is shorthand for the wildtype allele_
 
-**Sex-Linked Genes**
+= **Sex-Linked Genes** =
 
 _Males carry two alleles for each gene, while females carry only one._
 
@@ -17,7 +17,7 @@ _Males carry two alleles for each gene, while females carry only one._
 **Fibromelanin Suppressor** - f -
 
 
-**Autosomal Genes**
+= **Autosomal Genes** =
 
 **Extension**
 * **Birchen** - R -
