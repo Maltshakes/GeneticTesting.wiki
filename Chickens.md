@@ -4,17 +4,17 @@ _A "+" is shorthand for the wildtype allele_
 
 = **Sex-Linked Genes** =
 
-_Males carry two alleles for each gene, while females carry only one._
+_Males carry two alleles for each gene, while females carry only one. In the mod, this means females only need one copy of a recessive allele for it to express._
 
 **Gold**
-* **Gold** - g -
-* **Silver** - s -
+* **Gold** - g - recessive allele 
+* **Silver** - S - dominant allele
 
-**Chocolate** - c -
+**Chocolate** - c - recessive allele
 
-**Barred** - b -
+**Barred** - b - recessive allele
 
-**Fibromelanin Suppressor** - f -
+**Fibromelanin Suppressor** - D - dominant allele 
 
 
 = **Autosomal Genes** =
