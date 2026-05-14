@@ -38,7 +38,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 
 **Rufousing** - The range of the red pigment expressed, which is controlled by 20 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red pigment possible and max being the highest amount possible.
 
-**Red Shading** - The darkness of the red pigment expressed, which is controlled by 14 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of shading possible and max being the highest amount possible.
+**Red Shading** - The darkness of the red pigment expressed, which is controlled by 15 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of shading possible and max being the highest amount possible.
 
 **Sootiness** - The sootiness of black expressed, which causes black markings to be expanded. Controlled by 25 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of sootiness possible and max being the highest amount possible.
 
