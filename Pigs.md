@@ -39,29 +39,28 @@ _A "+" is shorthand for the wildtype allele_
 **Desaturation** - The range of pigment desaturation expressed, which subtly changes coloration by dulling it, and is controlled by 10 polygenes. This range is summarized on a scale of Min - Near Min - Low - Med-Low - Medium - Med-High - High - Near Max - Max, with Min being the least amount of dullness possible and max being the highest amount possible.
 
 **KIT**
-* **Belted** - Be - 
-* **Large Belt** - Be2 -
-* **Roan** - Rn -
-* **Dominant White 1** - 1 -
-* **Dominant White 2** - 2 -
-* **Tuxedo** - N2 -
-* **Patch** - P -
-* **Lethal** - L -
-* **Legacy Patch** - LP -
-* **Legacy Dom White** - LI -
+* **Belted** - Be - dominant allele that adds a thin white marking across the back, shoulders, and legs that resembles a belt.
+* **Large Belt** - Be2 - dominant allele that adds a wider white marking  across the back, shoulders, and legs that resembles a belt.
+* **Roan** - Rn - incomplete dominant allele that lightens the coat with each copy. Two copies results in a light gray coloration.
+* **Dominant White** - I - a dominant allele that produces a solid white pig.
+* **Tuxedo** - N2 - dominant allele that adds a white marking that covers the legs, stomach and a bit of the face.
+* **Patch** - P - a dominant allele that adds a large white marking that covers everything except the rump, ears, and the area around the eyes.
+* **Lethal White** - L - incomplete dominant allele that turns most of the pig white. This gene is homozygous lethal and piglets with two copies will die at birth.
+* **Legacy Patch** - LP - incomplete dominant allele that lighten the coat with each copy. Does not spawn anymore.
+* **Legacy Dom White** - LI - incomplete dominant allele that gave blue eyes if het, and produced a solid white pig if homo. Does not spawn anymore.
 
 **White Points**
-* **White Points** - be - 
-* **Legacy Tuxedo** - LT -
+* **White Points** - be - a recessive allele that resembles a less intense tuxedo. 
+* **Legacy Tuxedo** - LT - a dominant allele for an older version of tuxedo that no longer spawns.
 
 **White Extension**
-* **Undermarked** - mi -
-* **Medium** - 0 -
-* **Overmarked** - pl -
+* **Undermarked** - mi - recessive allele that reduces the spread of white markings like splash and tuxedo.
+* **Medium** - 0 - dominant allele that gives the normal appearance for white markings like splash and tuxedo.
+* **Overmarked** - pl - recessive allele that increases the spread of white markings like splash and tuxedo.
 
-**MITF** - H - 
+**MITF** - H - a dominant allele that adds a white marking to the underside of the pig. Also known as Hereford or Splash.
 
-**Blue Eyes** - blu -
+**Blue Eyes** - blu - recessive allele that gives one blue eye if het, and two blue eyes if homo.
 
 
 ***
