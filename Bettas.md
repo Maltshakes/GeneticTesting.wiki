@@ -5,9 +5,9 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 _A "+" is shorthand for the wildtype allele_
 
 **Iridescence** - co-dominant gene, resulting in three colors of blue with varying richness
-* **Turquoise** - Bl - "dominant" coloration which is a blue-green color when two Bl alleles are present.
+* **Turquoise** - + - "dominant" coloration which is a blue-green color when two Bl alleles are present.
 * **Steel Blue** - bl - "recessive" coloration which is a grey-blue color when two bl alleles are present.
-* **Royal Blue** - Bl/bl - incomplete dominant coloration which is a dark, rich blue. Requires one of each allele.
+* **Royal Blue** - +/bl - incomplete dominant coloration which is a dark, rich blue. Requires one of each allele.
 
 **Iridescence Hue** -
 The level of the blue hue expressed, which is controlled by polygenes. This level is summarized on a scale of Lightest - Near Lightest - Ultra Light - Super Light - Very Light - Light - Med-Light - Medium - Med-Dark - Dark - Very Dark - Super Dark - Ultra Dark - Near Darkest - Darkest, with Lightest being the least amount of iridescence hue possible (also referred to as green), and Darkest being the most possible.
