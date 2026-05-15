@@ -25,32 +25,32 @@ _Males carry two alleles for each gene, while females carry only one. In the mod
 * **Partridge** - b - co-dominant allele
 * **Extended Black** - E - co-dominant allele
 
-**Pattern** - Pg - incomplete dominant allele
+**Pattern** - Pg - incomplete dominant allele that produces patterns on the feathers when combined with other genes. 
 
-**Columbian** - Co - incomplete dominant allele
+**Columbian** - Co - incomplete dominant allele that restricts black pigment to the neck hackles, wing tips, and tail, with more copies leading to cleaner restriction.
 
-**Melanized** - Ml - incomplete dominant allele
+**Melanized** - Ml - incomplete dominant allele that extends black plumage color overall. More copies lead to a stronger effect.
 
-**Darkbrown** - db - incomplete dominant allele that turns black pigment to red. 
+**Darkbrown** - Db - incomplete dominant allele that reduces black pigment and enhances red pigment, leading to a dark reddish-brown appearance.
 
-**Charcoal** - cha - recessive allele
+**Charcoal** - cha - recessive allele that results in enhanced black pigment expression on the head and neck feathers. 
 
-**Mahogany** - Mh - incomplete dominant allele
+**Mahogany** - Mh - incomplete dominant allele that enhances red/gold pigment, making it deeper and more mahogany.
 
 **Dilute**
 * **Dilute** - Di - dominant allele that dilutes red pigment slightly.
 * **Cream** - Cr - dominant allele that dilutes red pigment slightly.
 
-**Lavender** - lav - 
+**Lavender** - lav - recessive allele that dilutes black to a dull blue-gray and red to a pale straw or cream color. Also called self-blue.
 
 **Splash** - Bl - incomplete dominant allele that dilutes black pigment to gray. Two copies results in black pigment being diluted to white with uneven dark spots. Also known as blue.
 
-**Cream** - ig - 
+**Cream** - ig - recessive allele that turns gold or red into a pale yellow, cream, or off-white color. Also known as inhibitor of gold.
 
 **Dominant White**
 * **Dominant White** - I - co-dominant allele that changes black pigment to white. One copy results in some white coloration with some leakage. Two copies is all black pigment is now white, and the chicken has golden eyes.
 * **Dun** - D - co-dominant allele that changes black pigment to brown. Each copy increases the effect.
-* **Smokey** - S - co-dominant allele that changes black pigment to gray. Each copy increases the effect.
+* **Smokey** - S - co-dominant allele that changes black pigment to gray. Each copy increases the effect. Het smokey prevents iridescence from expressing.
 
 **Recessive White**
 * **Recessive White** - c - recessive allele that is dominant over albino. Produces a solid white chicken.
