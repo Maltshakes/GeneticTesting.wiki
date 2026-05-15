@@ -18,16 +18,6 @@ The extent of the iridescence on the body, which is controlled by polygenes. Thi
 **Fin Iridescence Area** -
 The extent of the iridescence on the fins, which is controlled by polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence spread possible on the fins and Max being the most possible.
 
-**Iridescence Rims** - R - dominant gene that adds an iridescent edge to the fins and tail.
-
-**Iridescence Rims Level**
-The extent to which the iridescence rims expand over the fins and tail, which is controlled by polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence rims possible and Max being the most possible.
-
-**Masked Iridescence** - M - dominant allele that only expresses when a betta has full spread. Extends blue color to the head. The extent of the spread is controlled by masked iridescence area polygenes.
-
-**Masked Iridescence Area** -
-The extent of the masked iridescence spread expressed, which is controlled by polygenes. This extent is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of masked iridescence area possible and max being the highest amount possible. 
-
 **Iridescence Intensity** - scale...
 
 **Melano Black** - m -
@@ -57,6 +47,16 @@ The extent of the masked iridescence spread expressed, which is controlled by po
 * **Orange** - nr2 - 
 
 **Iridescence Spread** - Si - dominant allele that expands blue color to most, if not all, of the fish (except the head).
+
+**Masked Iridescence** - M - dominant allele that only expresses when a betta has full spread. Extends blue color to the head. The extent of the spread is controlled by masked iridescence area polygenes.
+
+**Masked Iridescence Area** -
+The extent of the masked iridescence spread expressed, which is controlled by polygenes. This extent is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of masked iridescence area possible and max being the highest amount possible. 
+
+**Iridescence Rims** - R - dominant gene that adds an iridescent edge to the fins and tail.
+
+**Iridescence Rims Level**
+The extent to which the iridescence rims expand over the fins and tail, which is controlled by polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence rims possible and Max being the most possible.
 
 **Butterfly** - B -
 
