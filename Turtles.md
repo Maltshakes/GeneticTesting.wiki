@@ -8,9 +8,9 @@ _A "+" is shorthand for the wildtype allele_
 
 **Melanized** - m - incomplete dominant allele that darkens the turtle with each copy present.
 
-**Melanin Pigment** - M - dominant allele 
+**Melanin Pigment** - M - incomplete dominant allele that is an alternative form of melanin with more green tones, darkens the turtle with each copy present. 
 
-**Green Pigment** - G - dominant allele
+**Green Pigment** - G - dominant allele that adds green pigment. 
 
 **Lavender** - lav - recessive allele that dilutes pigment to a pastel shade. Also gives the turtles reddish eyes. 
 
@@ -18,22 +18,16 @@ _A "+" is shorthand for the wildtype allele_
 
 **Golden** - The range of yellow pigment present, which is controlled by polygenes. This range is summarized on a scale of... 
 
-**Countershaded**
-* **Countershaded** - + - Cs - incomplete dominant
-* **Crisp-countershaded** - Cc - incomplete dominant
-* **Scale-countershaded** - Sc - incomplete dominant
-* **Non-countershaded** - nc - recessive
-
-**Tortishell** - To - dominant allele that adds shading to the edges of the scutes based on the lighter color in the turtle's color group, leading to color gradients on the scutes themselves.
+**Tortishell** - To - dominant allele that adds shading to the edges of the scutes based on the lighter color in the turtle's melanin/greenanin, leading to color gradients on the scutes themselves.
 
 **Pattern**
-* **Solid** - So - dominant allele, also known as all pattern. Producing a completely solid colored turtle based on their pigments. Dominant over flame.
-* **Flame** - Fl - dominant allele that removes pattern from the sides of the shell, resulting in a base colored area whose shape resembles flames.
-* **Patternless** - pl - recessive allele that removes all pattern, producing a solid base colored turtle with no pigments. 
+* **Solid** - So - dominant allele that changes the arrangement of the colors, resulting in a solid turtle whose shell color is expressed over the belly color. Dominant over flame.
+* **Flame** - Fl - dominant allele that extends the ventral (belly) color up the sides of the shell. The shape resembles flames.
+* **Patternless** - pl - recessive allele that changes the arrangement of the colors, resulting in a solid turtle whose belly color is expressed over the shell color.
 
 **Solid Modifier**
 * **Scale** - S - dominant allele that removes pattern in an outline around the scutes and gives the head and flippers a scaled appearance. Dominant over clown.
-* **Clown** - C - dominant allele that removes pattern in a thicker, lighter outline around the scutes, as well as on the head and flippers.
+* **Clown** - C - dominant allele that removes pattern in a thicker outline around the scutes, as well as on the head and flippers.
 
 **Piebald** - pi - recessive allele that causes unpigmented (white) body sections.
 
