@@ -8,15 +8,15 @@ _A "+" is shorthand for the wildtype allele_
 
 **Melanized** - m - incomplete dominant allele that darkens the turtle with each copy present.
 
-**Melanin Pigment** - M - incomplete dominant allele that is an alternative form of melanin with more green tones, darkens the turtle with each copy present. If green pigment is present, then it will be replaced by the melanin pigment.
+**Melanin Pigment** - M - dominant allele that either adds black pigment or makes black pigment dominant. It is an alternative form of melanin with more green tones, darkens the turtle with each copy present. If wildtype green pigment is also present, then the turtle will resemble one with olive pigment.
 
-**Green Pigment** - G - dominant allele that adds green and melanin pigment. 
+**Green Pigment** - O - dominant allele that adds olive pigment, which is green and melanin pigment combined. 
 
 **Lavender** - lav - recessive allele that dilutes pigment to a pastel shade. Also gives the turtles reddish eyes. 
 
-**Darkness** - The range of pigment darkeners present, which is controlled by polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Medium - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest amount of hue darkener possible and Max being the most.
+**Darkness** - The range of pigment darkeners present, which is controlled by 8 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Medium - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest amount of hue darkener possible and Max being the most.
 
-**Golden** - The range of yellow pigment present, which is controlled by polygenes. This range is summarized on a scale of... 
+**Golden** - The range of yellow pigment present, which is controlled by 10 polygenes. This range is summarized on a scale of ... 
 
 **Tortishell** - To - dominant allele that adds shading to the edges of the scutes based on the lighter color in the turtle's melanin/greenanin, leading to color gradients on the scutes themselves.
 
