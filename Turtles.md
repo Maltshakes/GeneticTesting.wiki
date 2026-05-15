@@ -8,9 +8,9 @@ _A "+" is shorthand for the wildtype allele_
 
 **Melanized** - m - incomplete dominant allele that darkens the turtle with each copy present.
 
-**Melanin Pigment** - M - incomplete dominant allele that is an alternative form of melanin with more green tones, darkens the turtle with each copy present. 
+**Melanin Pigment** - M - incomplete dominant allele that is an alternative form of melanin with more green tones, darkens the turtle with each copy present. If green pigment is present, then it will be replaced by the melanin pigment.
 
-**Green Pigment** - G - dominant allele that adds green pigment. 
+**Green Pigment** - G - dominant allele that adds green and melanin pigment. 
 
 **Lavender** - lav - recessive allele that dilutes pigment to a pastel shade. Also gives the turtles reddish eyes. 
 
