@@ -2,9 +2,9 @@
 
 _A "+" is shorthand for the wildtype allele_
 
-**Albino** - a - recessive allele that removes all black pigment.
+**Albino** - a - recessive allele that removes all black pigment. Also gives the turtle blue eyes. If combined with axanthic, gives ruby eyes and a whiter coloration.
 
-**Axanthic** - ax - recessive allele that removes all yellow pigment.
+**Axanthic** - ax - recessive allele that removes all yellow pigment. 
 
 **Melanized** - m - incomplete dominant allele that darkens the turtle with each copy present.
 
@@ -12,7 +12,7 @@ _A "+" is shorthand for the wildtype allele_
 
 **Green Pigment** - O - dominant allele that adds olive pigment, which is green and melanin pigment combined. 
 
-**Lavender** - lav - recessive allele that dilutes pigment to a pastel shade. Also gives the turtles reddish eyes. 
+**Lavender** - lav - recessive allele that dilutes pigment to a pastel shade. Also gives the turtles ruby eyes. 
 
 **Darkness** - The range of pigment darkeners present, which is controlled by 8 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Medium - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest amount of hue darkener possible and Max being the most.
 
