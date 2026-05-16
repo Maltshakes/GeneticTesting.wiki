@@ -19,7 +19,7 @@ The extent that the iridescence spreads on the fins, which is controlled by 2 po
 The level of the blue hue expressed, which is controlled by 10 polygenes. This level is summarized on a scale of Lightest - Near Lightest - Ultra Light - Super Light - Very Light - Light - Med-Light - Medium - Med-Dark - Dark - Very Dark - Super Dark - Ultra Dark - Near Darkest - Darkest, with Lightest being the least amount of iridescence hue possible (also referred to as green), and Darkest being the most possible.
 
 **Iridescence Intensity** - 
-The level of opacity of the iridescence, which is controlled by 4 polygenes. This intensity is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of iridescence opacity possible and Max being the most possible.
+The level of opacity of the iridescence, which is controlled by 2 polymorphic polygenes. This intensity is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of iridescence opacity possible and Max being the most possible.
 
 **Red**
 * **Red** - + - dominant allele that produces red pigment on the fish.
@@ -75,7 +75,7 @@ The level of the bloodred hue expressed, which is controlled by 10 polygenes. Th
 **Masked Iridescence** - M - dominant allele that only expresses when a betta has full spread or dragonscale and allows these genes to spread onto the head. The extent of the spread is controlled by masked iridescence area polygenes.
 
 **Masked Iridescence Area** -
-The extent of the masked iridescence spread expressed, which is controlled by polygenes. This extent is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of masked iridescence area possible and max being the highest amount possible. 
+The extent of the masked iridescence spread expressed, which is controlled by 3 polygenes. This extent is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of masked iridescence area possible and max being the highest amount possible. 
 
 **Iridescence Rims** - R - dominant gene that adds an iridescent edge to the fins and tail.
 
