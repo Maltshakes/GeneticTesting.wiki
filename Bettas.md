@@ -91,6 +91,10 @@ The extent of the butterfly coverage, which is controlled by 2 polygenes. This e
 * **Marble** - mb - incomplete dominant allele that produces a marbled or koi-like appearance. The cleanliness of the pattern, as well as the size/spread of the marble, is determined by polygenes. Also has different eye variants.
 * **Vanda** - v - incomplete dominant allele that is similar to marble, but only effects bloodred coloration and has its own distinct patterns. Also known as armageddon.
 
+**Iri Marble Size**
+
+**Iri Marble Quality**
+
 **Red Marble Size**
 
 **Red Marble Quality**
@@ -102,10 +106,6 @@ The extent of the butterfly coverage, which is controlled by 2 polygenes. This e
 **Bloodred Marble Size**
 
 **Bloodred Marble Quality**
-
-**Iri Marble Size**
-
-**Iri Marble Quality**
 
 **Opaque Marble Size**
 
