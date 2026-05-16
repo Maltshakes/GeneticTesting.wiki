@@ -21,7 +21,8 @@ The level of the blue hue expressed, which is controlled by 10 polygenes. This l
 **Iridescence Intensity** - 
 The level of opacity of the iridescence, which is controlled by 4 polygenes. This intensity is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of iridescence opacity possible and Max being the most possible.
 
-**Non Red**
+**Red**
+* **Red** - + - dominant allele that produces red pigment on the fish.
 * **Yellow** - nr1 - recessive allele that changes red pigment to yellow.
 * **Orange** - nr2 - recessive allele that changes red pigment to orange.
 
