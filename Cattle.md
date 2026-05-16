@@ -22,7 +22,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 * **Fawn** - f - recessive allele that restricts most of the black pigment when compared to wildtype agouti. Results in a red cow if female and a red male with a black "cape" and rear if male. If the masked gene is present then females will get a black mask, hooves and tail-tip and bulls will have black extremities similar to whats seen in wildtype agouti female cows. 
 * **Recessive Black** - a - recessive allele that results in a solid black cow.
 
-**Dominant Red** - e - dominant allele that results in a solid red cow.
+**Dominant Red** - DR - dominant allele that results in a solid red cow.
 
 **Dilute**
 * **Simmental** - S - incomplete dominant allele that dilutes black to dark brown and red to light brown. Stronger effect with two copies which leads to more grey coloration.
