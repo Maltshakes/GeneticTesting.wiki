@@ -7,23 +7,24 @@ _A "+" is shorthand for the wildtype allele_
 _Males carry two alleles for each gene, while females carry only one. In the mod, this means females only need one copy of a recessive allele for it to express._
 
 **Gold**
-* **Gold** - g - recessive allele 
-* **Silver** - S - incomplete dominant allele
+* **Gold** - g - recessive allele that causes the base color of plumage to be reddish-brown.
+* **Silver** - S - incomplete dominant allele that causes the base color of plumage to be silvery-white.
 
-**Chocolate** - c - recessive allele
+**Chocolate** - c - recessive allele that dilutes black pigment to a rich brown.
 
-**Barred** - b - recessive allele
+**Barred** - b - recessive allele that produces a black and white alternating striped pattern.
 
-**Fibromelanin Suppressor** - F - dominant allele 
+**Fibromelanin Suppressor** - Id - dominant allele that prevents fibromelanin from expressing.
 
 
 = **Autosomal Genes** =
 
 **Extension**
-* **Birchen** - R - co-dominant allele
-* **Wheaten** - wh - co-dominant allele
-* **Partridge** - b - co-dominant allele
-* **Extended Black** - E - co-dominant allele
+* **Duckwing** - + - co-dominant allele that produces the wildtype appearance.
+* **Birchen** - R - co-dominant allele that produces a black body, but allows coloring on the hackle, saddle, and breast.
+* **Wheaten** - wh - co-dominant allele that produces buff colored hens and roosters with darker "underfluff" with mostyl red tones with some yellow.
+* **Partridge** - b - co-dominant allele that is similar to the wildtype appearance, but with darker coloration on the hens. Also known as brown.
+* **Extended Black** - E - co-dominant allele that produces mostly black chickens.
 
 **Pattern** - Pg - incomplete dominant allele that produces patterns on the feathers when combined with other genes. 
 
