@@ -1,7 +1,7 @@
 ### Color Genes
 _A '+' is shorthand for the wildtype allele_
 
-**Albino** - a - recessive allele that removes all natural black pigment.
+**Albino** - a - recessive allele that removes all natural black pigment, producing a golden yellow axolotl. When combined with leucistic they will also get orange eyes. 
 
 **Axanthic** - ax - recessive allele that removes all natural yellow pigment.
 
@@ -9,7 +9,7 @@ _A '+' is shorthand for the wildtype allele_
 
 **Copper** - c - recessive allele that turns all natural dark/black pigment to a copper/brown pigment.
 
-**Leucistic** - d - recessive allele that removes natural pigment and turns the axolotl white. When combined with albino, axolotls will be white with pink eyes.
+**Leucistic** - d - recessive allele that removes natural pigment and turns the axolotl white. When combined with albino and axanthic, axolotls will be white with pink eyes.
 
 **Splash**
 * **Whitebelly** - Wh - recessive allele that adds a white pattern that extends from the axolotl's stomach. Dominant over piebald.
