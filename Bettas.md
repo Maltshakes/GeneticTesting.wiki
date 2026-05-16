@@ -21,6 +21,20 @@ The level of the blue hue expressed, which is controlled by 10 polygenes. This l
 **Iridescence Intensity** - 
 The level of opacity of the iridescence, which is controlled by 4 polygenes. This intensity is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of iridescence opacity possible and Max being the most possible.
 
+**Non Red**
+* **Yellow** - nr1 - recessive allele that changes red pigment to yellow.
+* **Orange** - nr2 - recessive allele that changes red pigment to orange.
+
+**Extended Red** - Er - dominant allele that produces a fish with a solid red body instead of brown. 
+
+**Red Mask** - R - incomplete dominant allele that covers the head with red pigment. More copies lead to more red coverage. Only expressed when extended red is present.
+
+**Bloodred** - BR - a dominant allele that adds a separate, darker form of red from traditional red. They can both be expressed at the same time.
+
+**Extended Bloodred** - BR - dominant allele that produces a fish with a solid dark red body instead of brown. 
+
+**Bloodred Mask** - BR - incomplete dominant allele that covers the head with bloodred pigment. More copies lead to more bloodred coverage. Only expressed when extended bloodred is present.
+
 **Melano Black** - m - recessive allele that changes brown pigment to black. Causes infertility in females.
 
 **Laced Black** - fb - recessive allele that changes brown pigment to black, but a lighter and lower opacity black than Melano. Also known as fertile black. When combined with melano black, creates an extremely dark black coloration (super black) and females are fertile.
@@ -31,21 +45,7 @@ The level of opacity of the iridescence, which is controlled by 4 polygenes. Thi
 
 **Metallic** - nm - incomplete dominant allele that gives bettas more shimmery, metallic-y iridescent scales. Causes copper coloration in expressed steel blue.
 
-**Bloodred** - BR - a dominant allele that adds a separate, darker form of red from traditional red. They can both be expressed at the same time.
-
-**Extended Bloodred** - BR - dominant allele that produces a fish with a solid dark red body instead of brown. 
-
-**Bloodred Mask** - BR - incomplete dominant allele that covers the head with bloodred pigment. More copies lead to more bloodred coverage. Only expressed when extended bloodred is present.
-
 **Opaque** - Op - incomplete dominant allele that makes iridescence opaque white with mild hue. Also called pastel when heterozygous.
-
-**Non Red**
-* **Yellow** - nr1 - recessive allele that changes red pigment to yellow.
-* **Orange** - nr2 - recessive allele that changes red pigment to orange.
-
-**Extended Red** - Er - dominant allele that produces a fish with a solid red body instead of brown. 
-
-**Red Mask** - R - incomplete dominant allele that covers the head with red pigment. More copies lead to more red coverage. Only expressed when extended red is present.
 
 **Iridescence Spread** - Si - dominant allele that expands blue color to most, if not all, of the fish (except the head).
 
