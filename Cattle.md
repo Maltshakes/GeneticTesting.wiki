@@ -33,9 +33,9 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 **Chocolate** - c - recessive allele that turns black to a shade of chocolate brown. Also known as Dexter Dun.
 
 **Mealy** 
-**Mealy** - + - recessive allele adds a white nose ring and red dorsal stripe.
-**Non-mealy** - NM - dominant allele without nose ring or dorsal stripe.
-**Extended Mealy** - ex - actually not sure this does anything.
+* **Mealy** - + - recessive allele adds a white nose ring and red dorsal stripe.
+* **Non-mealy** - NM - dominant allele without nose ring or dorsal stripe.
+* **Extended Mealy** - ex - actually not sure this does anything.
 
 **Eelstripe** - eel - dominant allele that only expresses if mealy is expressed. Dilutes the dorsal stripe to gray.
 
