@@ -9,10 +9,10 @@ _A "+" is shorthand for the wildtype allele_
 * **Steel Blue** - bl - recessive allele which produces a grey-blue color when two bl alleles are present.
 * _Royal Blue_ - +/bl - coloration which is a dark, rich blue. Requires one of each allele.
 
-**Body Iridescence Area** -
+**Iridescence Body Area** -
 The extent that the iridescence spreads on the body, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence spread possible on the body and Max being the most possible.
 
-**Fin Iridescence Area** -
+**Iridescence Fin Area** -
 The extent that the iridescence spreads on the fins, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence spread possible on the fins and Max being the most possible.
 
 **Iridescence Hue** -
@@ -26,11 +26,23 @@ The level of opacity of the iridescence, which is controlled by 4 polygenes. Thi
 * **Yellow** - nr1 - recessive allele that changes red pigment to yellow.
 * **Orange** - nr2 - recessive allele that changes red pigment to orange.
 
+**Red Body Area** -
+
+**Red Fin Area** -
+
+**Rufousing** - 
+
 **Extended Red** - Er - dominant allele that produces a fish with a solid red body instead of brown. 
 
 **Red Mask** - R - incomplete dominant allele that covers the head with red pigment. More copies lead to more red coverage. Only expressed when extended red is present.
 
 **Bloodred** - BR - a dominant allele that adds a separate, darker form of red from traditional red. They can both be expressed at the same time.
+
+**Body Bloodred Area** -
+
+**Bloodred Fin Area** -
+
+**Bloodred Rufousing** -
 
 **Extended Bloodred** - BR - dominant allele that produces a fish with a solid dark red body instead of brown. 
 
@@ -57,25 +69,38 @@ The extent of the masked iridescence spread expressed, which is controlled by po
 
 **Iridescence Rims** - R - dominant gene that adds an iridescent edge to the fins and tail.
 
-**Iridescence Rims Level**
+**Iridescence Rims Level** -
 The extent to which the iridescence rims expand over the fins and tail, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence rims possible and Max being the most possible.
 
-**Butterfly** - B - dominant allele that causes the edges of the fins to be transparent/white. If combined with black lace, results in black, transparent edges. If combined with super black, the edges will be solid black. 
+**Butterfly** - B - dominant allele that causes the edges of the fins to be transparent/white. If combined with black lace it results in black, transparent edges. If combined with super black the edges will be solid black. 
 
 **Butterfly Level** - 
 The extent of the butterfly coverage, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of butterfly coverage possible, and Max being the most.
 
 **Marble**
-* **Marble** - mb - incomplete dominant allele that produces a marbled or koi-like appearance. The cleanliness of the pattern, as well as the size/spread of the marble, is determined by polygenes.
+* **Marble** - mb - incomplete dominant allele that produces a marbled or koi-like appearance. The cleanliness of the pattern, as well as the size/spread of the marble, is determined by polygenes. Also has different eye variants.
 * **Vanda** - v - incomplete dominant allele that is similar to marble, but only effects bloodred coloration and has its own distinct patterns. Also known as armageddon.
 
 **Red Marble Size**
 
 **Red Marble Quality**
 
-**Red Marble Area**
- 
-to be continued...
+**Black Marble Size**
+
+**Black Marble Quality**
+
+**Bloodred Marble Size**
+
+**Bloodred Marble Quality**
+
+**Iri Marble Size**
+
+**Iri Marble Quality**
+
+**Opaque Marble Size**
+
+**Opaque Marble Quality**
+
 
 ***
 
