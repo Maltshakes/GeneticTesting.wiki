@@ -99,13 +99,13 @@ The extent of the butterfly coverage, which is controlled by 2 polygenes. This e
 
 **Red Marble Quality**
 
-**Black Marble Size**
-
-**Black Marble Quality**
-
 **Bloodred Marble Size**
 
 **Bloodred Marble Quality**
+
+**Black Marble Size**
+
+**Black Marble Quality**
 
 **Opaque Marble Size**
 
