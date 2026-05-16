@@ -42,7 +42,7 @@ _A "+" is shorthand for the wildtype allele_
 * **Belted** - Be - dominant allele that adds a thin white marking across the back, shoulders, and legs that resembles a belt.
 * **Large Belt** - Be2 - dominant allele that adds a wider white marking  across the back, shoulders, and legs that resembles a belt.
 * **Roan** - Rn - incomplete dominant allele that lightens the coat with each copy. Two copies results in a light gray coloration.
-* **Dominant White** - I - a dominant allele that produces a solid white pig.
+* **Dominant White** - I - a dominant allele that produces a solid white pig with blue eyes.
 * **Tuxedo** - N2 - dominant allele that adds a white marking that covers the legs, stomach and a bit of the face.
 * **Patch** - P - a dominant allele that adds a large white marking that covers everything except the rump, ears, and the area around the eyes.
 * **Lethal White** - L - incomplete dominant allele that turns most of the pig white. This gene is homozygous lethal and piglets with two copies will die at birth.
