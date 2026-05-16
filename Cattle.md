@@ -20,7 +20,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 * **Wildtype** - + - dominant allele that causes the wildtype appearance.
 * **Whitebelly** - w - recessive allele that reduces some red pigment and effects black pigment to a lesser degree and smooths out the whole pattern, bulls are generally darker patterned than cows. 
 * **Fawn** - f - recessive allele that restricts most of the black pigment when compared to wildtype agouti. Results in a red cow if female and a red male with a black "cape" and rear if male. If the masked gene is present then females will get a black mask, hooves and tail-tip and bulls will have black extremities similar to whats seen in wildtype agouti female cows. 
-* **Recessive Black** - a - recessive allele that results in a solid black cow.
+* **Recessive Black** - a - recessive allele that results in a solid black cow. Doesn't seem to spawn in game?
 
 **Dominant Red** - DR - dominant allele that results in a solid red cow.
 
@@ -32,7 +32,10 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 
 **Chocolate** - c - recessive allele that turns black to a shade of chocolate brown. Also known as Dexter Dun.
 
-**Mealy** - m - recessive allele adds a white nose ring and red dorsal stripe.
+**Mealy** 
+**Mealy** - + - recessive allele adds a white nose ring and red dorsal stripe.
+**Non-mealy** - NM - dominant allele without nose ring or dorsal stripe.
+**Extended Mealy** - ex - actually not sure this does anything.
 
 **Eelstripe** - eel - dominant allele that only expresses if mealy is expressed. Dilutes the dorsal stripe to gray.
 
