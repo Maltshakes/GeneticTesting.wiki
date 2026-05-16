@@ -53,7 +53,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 
 **Pinzguaer Extension**
 * **Plus Spots** - pl - recessive allele that widens the white line.
-* **Normal** - 0 - dominant allele that leaves the white line unchanged.
+* **Normal** - + - dominant allele that leaves the white line unchanged.
 * **Minus Spots** - mi - recessive allele that narrows the white line.
 
 **Colorsided** - CS - a dominant allele that adds a white coat pattern, present on the back and belly.
