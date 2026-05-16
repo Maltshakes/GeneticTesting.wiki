@@ -35,7 +35,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 **Mealy** 
 * **Mealy** - + - recessive allele adds a white nose ring and red dorsal stripe.
 * **Non-mealy** - NM - dominant allele without nose ring or dorsal stripe.
-* **Extended Mealy** - ex - actually not sure this does anything.
+* **Extended Mealy** - ex - actually not sure this does anything but your cows can have it.
 
 **Eelstripe** - eel - dominant allele that only expresses if mealy is expressed. Dilutes the dorsal stripe to gray.
 
