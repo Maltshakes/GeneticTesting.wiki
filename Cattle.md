@@ -69,7 +69,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 **Legacy Belted** - legacy gene that no longer spawns, only present in cows that are from older saves. The section only appears in the book if your cow has a legacy allele.
 * **Legacy Belted** - LBe - dominant allele that adds a white stripe across the body. Present on older versions of the mod.
 * **Legacy Blaze** - LBl - dominant allele that adds a white marking to the face. Two copies leads to a fully white head. Present on older versions of the mod.
-* **Legacy Brockling** - LBr - dominant allele that causes lighter patches of color around the eyes and face. 
+* **Legacy Brockling** - LBr - dominant allele that causes lighter patches of color around the eyes and face. Present on older versions of the mod.
 
 
 ***
