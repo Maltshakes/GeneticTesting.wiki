@@ -29,6 +29,7 @@ _A "+" is shorthand for the wildtype allele_
 * **Cream** - Cr 
 * **Off-White** - Ow 
 * **White** - Wh - has the strongest red inhibition
+* **Legacy** - L - not present on newer version, black colored red inhibitor. 
 
 **Rufousing** -
 The range of the red pigment expressed, which is controlled by 8 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red pigment possible and max being the highest amount possible. 
