@@ -91,26 +91,35 @@ The extent of the butterfly coverage, which is controlled by 2 polygenes. This e
 * **Marble** - mb - incomplete dominant allele that produces a marbled or koi-like appearance. The cleanliness of the pattern, as well as the size/spread of the marble, is determined by polygenes. Also has different eye variants.
 * **Vanda** - v - incomplete dominant allele that is similar to marble, but only effects bloodred coloration and has its own distinct patterns. Also known as armageddon.
 
-**Iri Marble Size**
+**Iri Marble Size** -
+The size/spread of the iridescence marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of iridescence marbling possible, and Max being the most possible.
 
-**Iri Marble Quality**
+**Iri Marble Quality** -
+The quality/cleanliness of the iridescence marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of iridescence marbling possible, and Max being the best quality possible.
 
-**Red Marble Size**
+**Red Marble Size** -
+The size/spread of the red marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of red marbling possible, and Max being the most possible.
 
-**Red Marble Quality**
+**Red Marble Quality** -
+The quality/cleanliness of the red marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of red marbling possible, and Max being the best quality possible.
 
-**Bloodred Marble Size**
+**Bloodred Marble Size** -
+The size/spread of the bloodred marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of bloodred marbling possible, and Max being the most possible.
 
-**Bloodred Marble Quality**
+**Bloodred Marble Quality** -
+The quality/cleanliness of the bloodred marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of bloodred marbling possible, and Max being the best quality possible.
 
-**Black Marble Size**
+**Black Marble Size** -
+The size/spread of the black marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of black marbling possible, and Max being the most possible.
 
-**Black Marble Quality**
+**Black Marble Quality** -
+The quality/cleanliness of the black marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of black marbling possible, and Max being the best quality possible.
 
-**Opaque Marble Size**
+**Opaque Marble Size** -
+The size/spread of the opaque marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of opaque marbling possible, and Max being the most possible.
 
-**Opaque Marble Quality**
-
+**Opaque Marble Quality** -
+The quality/cleanliness of the opaque marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of opaque marbling possible, and Max being the best quality possible.
 
 ***
 
