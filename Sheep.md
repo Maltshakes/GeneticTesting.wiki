@@ -33,7 +33,7 @@ _A "+" is shorthand for the wildtype allele_
 **Rufousing** -
 The range of the red pigment expressed, which is controlled by 8 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red pigment possible and max being the highest amount possible. 
 
-**Mealy** - M - dominant allele that adds a white ring around the nose, males also show white back spots. Some genes suppress expression of mealy.
+**Mealy** - + - dominant allele that adds a white ring around the nose, males also show white back spots. Some genes suppress expression of mealy.
 
 **Blaze**
 * **Nadji** - n - a recessive allele that causes sheep to have a white head, neck, and legs.
