@@ -26,11 +26,14 @@ The level of opacity of the iridescence, which is controlled by 4 polygenes. Thi
 * **Yellow** - nr1 - recessive allele that changes red pigment to yellow.
 * **Orange** - nr2 - recessive allele that changes red pigment to orange.
 
-**Red Body Area** -
+**Red Body Area** - 
+The extent that the red spreads on the body, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of red spread possible on the body and Max being the most possible.
 
 **Red Fin Area** -
+The extent that the red spreads on the fins, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of red spread possible on the fins and Max being the most possible.
 
 **Rufousing** - 
+The level of the red hue expressed, which is controlled by 10 polygenes. This level is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red hue possible, and Max being the most possible.
 
 **Extended Red** - Er - dominant allele that produces a fish with a solid red body instead of brown. 
 
@@ -38,11 +41,14 @@ The level of opacity of the iridescence, which is controlled by 4 polygenes. Thi
 
 **Bloodred** - BR - a dominant allele that adds a separate, darker form of red from traditional red. They can both be expressed at the same time.
 
-**Body Bloodred Area** -
+**Bloodred Body Area** -
+The extent that the bloodred spreads on the body, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of bloodred spread possible on the body and Max being the most possible.
 
 **Bloodred Fin Area** -
+The extent that the bloodred spreads on the fins, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of bloodred spread possible on the fins and Max being the most possible.
 
 **Bloodred Rufousing** -
+The level of the bloodred hue expressed, which is controlled by 10 polygenes. This level is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of bloodred hue possible, and Max being the most possible.
 
 **Extended Bloodred** - BR - dominant allele that produces a fish with a solid dark red body instead of brown. 
 
@@ -60,9 +66,13 @@ The level of opacity of the iridescence, which is controlled by 4 polygenes. Thi
 
 **Opaque** - Op - incomplete dominant allele that makes iridescence opaque white with mild hue. Also called pastel when heterozygous.
 
-**Iridescence Spread** - Si - dominant allele that expands blue color to most, if not all, of the fish (except the head).
+**Dragonscale** - Dr - incomplete dominant allele that produces thicker, metallic scales covering the iridescent layer of the body. Homozygous dragonscale lowers the health of the betta, and more copies lead to more spread. This spread is also affected by polygenes.
 
-**Masked Iridescence** - M - dominant allele that only expresses when a betta has full spread. Extends blue color to the head. The extent of the spread is controlled by masked iridescence area polygenes.
+**Dragonscale Inhibitor** - Di - incomplete dominant allele that reduces the expression of dragonscale. Each copy further inhibits expression.
+
+**Iridescence Spread** - Si - dominant allele that expands blue color to most, if not all, of the fish (except the head). Also known as full spread.
+
+**Masked Iridescence** - M - dominant allele that only expresses when a betta has full spread or dragonscale and allows these genes to spread onto the head. The extent of the spread is controlled by masked iridescence area polygenes.
 
 **Masked Iridescence Area** -
 The extent of the masked iridescence spread expressed, which is controlled by polygenes. This extent is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of masked iridescence area possible and max being the highest amount possible. 
