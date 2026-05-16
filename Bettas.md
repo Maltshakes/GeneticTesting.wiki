@@ -5,46 +5,47 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 _A "+" is shorthand for the wildtype allele_
 
 **Iridescence** - co-dominant gene, resulting in three colors of blue with varying richness
-* **Turquoise** - + - "dominant" coloration which is a blue-green color when two Bl alleles are present.
-* **Steel Blue** - bl - "recessive" coloration which is a grey-blue color when two bl alleles are present.
-* **Royal Blue** - +/bl - incomplete dominant coloration which is a dark, rich blue. Requires one of each allele.
-
-**Iridescence Hue** -
-The level of the blue hue expressed, which is controlled by polygenes. This level is summarized on a scale of Lightest - Near Lightest - Ultra Light - Super Light - Very Light - Light - Med-Light - Medium - Med-Dark - Dark - Very Dark - Super Dark - Ultra Dark - Near Darkest - Darkest, with Lightest being the least amount of iridescence hue possible (also referred to as green), and Darkest being the most possible.
+* **Turquoise** - + - dominant allele which produces a blue-green color when two + alleles are present.
+* **Steel Blue** - bl - recessive allele which produces a grey-blue color when two bl alleles are present.
+* _Royal Blue_ - +/bl - coloration which is a dark, rich blue. Requires one of each allele.
 
 **Body Iridescence Area** -
-The extent of the iridescence on the body, which is controlled by polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence spread possible on the body and Max being the most possible.
+The extent that the iridescence spreads on the body, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence spread possible on the body and Max being the most possible.
 
 **Fin Iridescence Area** -
-The extent of the iridescence on the fins, which is controlled by polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence spread possible on the fins and Max being the most possible.
+The extent that the iridescence spreads on the fins, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence spread possible on the fins and Max being the most possible.
 
-**Iridescence Intensity** - scale...
+**Iridescence Hue** -
+The level of the blue hue expressed, which is controlled by 10 polygenes. This level is summarized on a scale of Lightest - Near Lightest - Ultra Light - Super Light - Very Light - Light - Med-Light - Medium - Med-Dark - Dark - Very Dark - Super Dark - Ultra Dark - Near Darkest - Darkest, with Lightest being the least amount of iridescence hue possible (also referred to as green), and Darkest being the most possible.
 
-**Melano Black** - m -
+**Iridescence Intensity** - 
+The level of opacity of the iridescence, which is controlled by 4 polygenes. This intensity is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of iridescence opacity possible and Max being the most possible.
 
-**Laced Black** - fb - 
+**Melano Black** - m - recessive allele that changes brown pigment to black. Causes infertility in females.
 
-**Cambodian** - c -
+**Laced Black** - fb - recessive allele that changes brown pigment to black, but a lighter and lower opacity black than Melano. Also known as fertile black. When combined with melano black, creates an extremely dark black coloration (super black) and females are fertile.
 
-**Extended Red** - Er - 
+**Cambodian** - c - recessive allele that removes dark pigment, turning it white. Leaves red uneffected.
 
-**Blonde** - b -
+**Blonde** - b - recessive allele that removes black pigment, giving an overall pastel effect. 
 
-**Metallic** - nm -
+**Metallic** - nm - incomplete dominant allele that gives bettas more shimmery, metallic-y iridescent scales. Causes copper coloration in expressed steel blue.
 
-**Red Mask** - R -
+**Bloodred** - BR - a dominant allele that adds a separate, darker form of red from traditional red. They can both be expressed at the same time.
 
-**Bloodred** - BR -
+**Extended Bloodred** - BR - dominant allele that produces a fish with a solid dark red body instead of brown. 
 
-**Extended Bloodred** - BR -
+**Bloodred Mask** - BR - incomplete dominant allele that covers the head with bloodred pigment. More copies lead to more bloodred coverage. Only expressed when extended bloodred is present.
 
-**Bloodred Mask** - BR
-
-**Opaque** - Op - 
+**Opaque** - Op - incomplete dominant allele that makes iridescence opaque white with mild hue. Also called pastel when heterozygous.
 
 **Non Red**
-* **Yellow** - nr1 -
-* **Orange** - nr2 - 
+* **Yellow** - nr1 - recessive allele that changes red pigment to yellow.
+* **Orange** - nr2 - recessive allele that changes red pigment to orange.
+
+**Extended Red** - Er - dominant allele that produces a fish with a solid red body instead of brown. 
+
+**Red Mask** - R - incomplete dominant allele that covers the head with red pigment. More copies lead to more red coverage. Only expressed when extended red is present.
 
 **Iridescence Spread** - Si - dominant allele that expands blue color to most, if not all, of the fish (except the head).
 
@@ -56,15 +57,16 @@ The extent of the masked iridescence spread expressed, which is controlled by po
 **Iridescence Rims** - R - dominant gene that adds an iridescent edge to the fins and tail.
 
 **Iridescence Rims Level**
-The extent to which the iridescence rims expand over the fins and tail, which is controlled by polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence rims possible and Max being the most possible.
+The extent to which the iridescence rims expand over the fins and tail, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence rims possible and Max being the most possible.
 
-**Butterfly** - B -
+**Butterfly** - B - dominant allele that causes the edges of the fins to be transparent/white. If combined with black lace, results in black, transparent edges. If combined with super black, the edges will be solid black. 
 
-**Butterfly Level** - scale...
+**Butterfly Level** - 
+The extent of the butterfly coverage, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of butterfly coverage possible, and Max being the most.
 
 **Marble**
-* **Marble** - mb -
-* **Vanda** - v -
+* **Marble** - mb - incomplete dominant allele that produces a marbled or koi-like appearance. The cleanliness of the pattern, as well as the size/spread of the marble, is determined by polygenes.
+* **Vanda** - v - incomplete dominant allele that is similar to marble, but only effects bloodred coloration and has its own distinct patterns. Also known as armageddon.
 
 **Red Marble Size**
 
