@@ -4,7 +4,7 @@ _A "+" is shorthand for the wildtype allele_
 
 **Extension** (listed in order of dominance)
 * **Dom Black** - D - dominant allele that results in an all black llama. Dominant over other extension genes, as well as over the agouti genes.
-* **Self** - e - dominant allele that results in an all tan llama. Dominant over wildtype extension and the agouti genes.
+* **Self** - E - dominant allele that results in an all tan llama. Dominant over wildtype extension and the agouti genes.
 * **Wildtype** - + - recessive allele that gives the wildtype appearance.
 
 **Agouti** (listed in order of dominance)
