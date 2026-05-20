@@ -71,7 +71,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 * **Pinzgauer** - P - incomplete dominant allele that adds a line of white along the back and underbelly. The size of the white line is controlled by the pinzgauer extension gene. Dominant over wildtype.
 * **Wildtype** - + - dominant allele that prevents expression of piebald. Two copies means no expression of any spots.
 * **Piebald** - pi - recessive allele that causes unpigmented (white) body sections.
-* __Pinz/Here__ - H/P - one copy of Hereford and Pinzgauer each leads to a white mask and socks with a white stripe down the back. 
+* _Pinz/Here_ - H/P - one copy of Hereford and Pinzgauer each leads to a white mask and socks with a white stripe down the back. 
 
 **Pinzguaer Extension**
 * **Plus Spots** - pl - recessive allele that widens the white line.
