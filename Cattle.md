@@ -47,7 +47,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 
 **Roan** - Rn - incomplete dominant allele that gives a mixture of colored and white hairs, with more white hairs concentrated around the rump. Two copies leads to a completely white cow. 
 
-**Speckled** - P - incomplete dominant allele that gives small spots of white markings that originate from the rump. Two copies leads to a nearly completely white cow with color still showing around the ears, eyes, and feet.
+**Speckled** - Sp - incomplete dominant allele that gives small spots of white markings that originate from the rump. Two copies leads to a nearly completely white cow with color still showing around the ears, eyes, and feet.
 
 **White Face**
 * **Hereford** - H - incomplete dominant allele that adds a white mask and socks. With two copies the belly also becomes white.
@@ -60,16 +60,18 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 * **Minus Spots** - mi - recessive allele that narrows the white line.
 * **Backstripe** - bk - this spawns in game but I'm not sure it does anything yet. 
 
-**Colorsided** - CS - a dominant allele that adds a white coat pattern, present on the back and belly.
+**Colorsided** - Cs - a dominant allele that adds a white coat pattern, present on the back and belly.
 
-**Belted** - Be - a dominant allele that adds a white stripe across the body. 
+**Belted** - Bt - a dominant allele that adds a white stripe across the body. 
 
 **Blaze** - Bl - incomplete dominant allele that adds a white marking to the face. Two copies leads to a fully white head.
 
-**Legacy Belted** - legacy gene that no longer spawns, only present in cows that are from older saves. The section only appears in the book if your cow has a legacy allele.
-* **Legacy Belted** - LBe - dominant allele that adds a white stripe across the body. Present on older versions of the mod.
-* **Legacy Blaze** - LBl - dominant allele that adds a white marking to the face. Two copies leads to a fully white head. Present on older versions of the mod.
-* **Legacy Brockling** - LBr - dominant allele that causes lighter patches of color around the eyes and face. Present on older versions of the mod.
+**Brockling** - Bc - incomplete dominant allele that causes lighter patches of color around the eyes and face.
+
+**Legacy** - legacy genes that no longer spawn, but they do have newer alternatives. Only present in cows that are from older saves. The section only appears in the book if your cow has a legacy allele.
+* **Legacy Belted** - LBt - dominant allele that adds a white stripe across the body. Present on older versions of the mod.
+* **Legacy Blaze** - LBl - incomplete dominant allele that adds a white marking to the face. Two copies leads to a fully white head. Present on older versions of the mod.
+* **Legacy Brockling** - LBc - dominant allele that causes lighter patches of color around the eyes and face. Present on older versions of the mod.
 
 
 ***
