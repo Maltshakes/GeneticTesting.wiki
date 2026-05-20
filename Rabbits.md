@@ -20,17 +20,29 @@ _A "+" is shorthand for the wildtype allele_
 * **Himalayan** - h - recessive allele that removes most coat pigment, leaving colored points on the feet, nose, and ears. Also referred to as Californian and pointed white.
 * **Albino** - c - recessive allele that removes coat pigment, resulting in a white rabbit with red eyes. Also referred to as red-eyed white.
 
-**Chocolate** - b - recessive allele that changes pigment production from black to a light brown.
+**Chocolate**
+* **Wildtype** - + - dominant allele that has normal pigment production.
+* **Chocolate** - b - recessive allele that changes pigment production from black to a light brown.
 
-**Dilute** - d - recessive allele that dilutes black to a light gray. Also causes dark blue eyes.
+**Dilute**
+* **Wildtype** - + - dominant allele that has normal pigment production.
+* **Dilute** - d - recessive allele that dilutes black to a light gray. Also causes dark blue eyes.
 
-**Lutino** - p - recessive allele that dilutes black to a orange/brown color.
+**Lutino**
+* **Wildtype** - + - dominant allele that has normal pigment production.
+* **Lutino** - p - recessive allele that dilutes black to a orange/brown color.
 
-**Spotted** - En - incomplete dominant allele that causes white patches. Also known as Broken when there is one allele, or Charlie when there are two alleles.
+**Spotted**
+* **Spotted** - En - incomplete dominant allele that causes white patches. Also known as Broken when there is one allele, or Charlie when there are two alleles.
+* **Wildtype** - + - recessive allele that does not express the spotted phenotype
 
-**Dutch** - du - recessive allele that causes a distinct white blaze, feet, and often neck area.
+**Dutch**
+* **Wildtype** - + - dominant allele that does not express the Dutch pattern.
+* **Dutch** - du - recessive allele that causes a distinct white blaze, feet, and often neck area.
 
-**Vienna** - v - incomplete dominant allele that causes various small white markings and occasionally light blue eyes when there is one copy. Two copies results in a white rabbit with light blue eyes. Also referred to as blue-eyed white. 
+**Vienna**
+* **Vienna** - v - incomplete dominant allele that causes various small white markings and occasionally light blue eyes when there is one copy. Two copies results in a white rabbit with light blue eyes. Also referred to as blue-eyed white. 
+* **Wildtype** - + - recessive allele that does not express the Vienna phenotype
 
 
 ***
