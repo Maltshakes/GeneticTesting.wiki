@@ -22,7 +22,7 @@ _A '+' is shorthand for the wildtype allele_
 * **Leucistic** - d - recessive allele that removes natural pigment and turns the axolotl white. When combined with albino and axanthic, axolotls will be white with pink eyes.
 
 **Splash**
-* **Wildtype** - + - dominant allele that prevents splash from expressing.
+* **Wildtype** - + - dominant allele that does not have unpigmented (white) areas.
 * **Whitebelly** - Wh - recessive allele that adds a white pattern that extends from the axolotl's stomach. Dominant over piebald.
 * **Piebald** - Pi - recessive allele that adds an irregular and highly variable white pattern. 
 
