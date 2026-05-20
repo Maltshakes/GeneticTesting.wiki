@@ -49,7 +49,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 
 **Speckled** - Sp - incomplete dominant allele that gives small spots of white markings that originate from the rump. Two copies leads to a nearly completely white cow with color still showing around the ears, eyes, and feet.
 
-**White Face**
+**Spots**
 * **Hereford** - H - incomplete dominant allele that adds a white mask and socks. With two copies the belly also becomes white.
 * **Pinzgauer** - P - dominant allele that adds a line of white along the back and underbelly. The size of the white line is controlled by the pinzgauer extension gene.
 * **Piebald** - pi - recessive allele that causes unpigmented (white) body sections.
