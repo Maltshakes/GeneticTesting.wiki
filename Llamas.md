@@ -1,7 +1,5 @@
 ### Color Genes
 
-_A "+" is shorthand for the wildtype allele_
-
 **Extension** (listed in order of dominance)
 * **Dom Black** - D - dominant allele that results in an all black llama. Dominant over other extension genes, as well as over the agouti genes.
 * **Self** - E - dominant allele that results in an all tan llama. Dominant over wildtype extension and the agouti genes.
@@ -16,14 +14,21 @@ _A "+" is shorthand for the wildtype allele_
 * **Black and Tan** - t - recessive allele that results in a black llama with tan undersides.
 * **Recessive Black** - a - recessive allele that results in a coat that looks the same as dominant black.
 
-**Dominant White** - Wh - dominant allele that results in an all white coat.
+**Dominant White**
+* **Dominant White** - Wh - dominant allele that results in an all white coat.
+* **Wildtype** - + - recessive allele that does not express the dominant white phenotype.
 
-**Roan** - Rn - dominant allele that causes a white frosted effect on colored coats.
+**Roan**
+* **Roan** - Rn - dominant allele that causes a white frosted effect on colored coats.
+* **Wildtype** - + - recessive allele that does not express the roan phenotype.
 
-**Piebald** - s - recessive allele that causes unpigmented (white) body sections. 
+**Piebald**
+* **Wildtype** - + - dominant allele that prevents expression of piebald.
+* **Piebald** - s - recessive allele that causes unpigmented (white) body sections. 
 
-**Tuxedo** - Tu - dominant allele that causes white markings that typically appear on the face, neck, chest, and lower legs. 
-
+**Tuxedo**
+* **Tuxedo** - Tu - dominant allele that causes white markings that typically appear on the face, neck, chest, and lower legs. 
+* **Wildtype** - + - recessive allele that does not express the tuxedo phenotype.
 
 ***
 
