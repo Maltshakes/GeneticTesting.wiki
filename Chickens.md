@@ -1,7 +1,5 @@
 ### Color Genes
 
-_A "+" is shorthand for the wildtype allele_
-
 = **Sex-Linked Genes** =
 
 _In the mod, males carry two alleles for each sex-linked gene, while females carry only one. This means females only need one copy of a recessive allele for it to express while males still need the usual two._
