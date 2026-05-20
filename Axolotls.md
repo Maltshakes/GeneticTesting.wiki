@@ -1,5 +1,4 @@
 ### Color Genes
-_A '+' is shorthand for the wildtype allele_
 
 **Albino**
 * **Wildtype** - + - dominant allele that has normal pigment expression.
