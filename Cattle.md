@@ -1,7 +1,5 @@
 ### Color Genes
 
-_A "+" is shorthand for the wildtype allele_
-
 Mooshrooms and mooblooms share the same genetics as cows, except the colors are changed. If you shear a mooshroom or moobloom they will be converted into a normal cow with the same genetics. The two base colors for cattle, unaffected by dilutes, are red and black. 
 * For red mooshrooms, black is still black, but red is now a more vibrant red.
 * For brown mooshrooms, black is now dark brown, and red is light brown.  
