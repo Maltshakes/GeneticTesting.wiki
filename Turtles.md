@@ -17,8 +17,8 @@
 * **Wildtype** - + - recessive allele that does not express the melanin pigment phenotype.
 
 **Green Pigment**
-* **Green Pigment** - O - dominant allele that adds olive pigment, which is green and melanin pigment combined.
-* **Wildtype** - + - recessive allele that expresses green pigment. 
+* **Olive** - O - dominant allele that adds olive pigment, which is green and melanin pigment combined.
+* **Green** - + - recessive allele that expresses green pigment. 
 
 **Lavender**
 * **Wildtype** - + - dominant allele that has normal pigment production.
