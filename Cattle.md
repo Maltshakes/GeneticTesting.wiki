@@ -62,14 +62,14 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 
 **Colorsided** - Cs - a dominant allele that adds a white coat pattern, present on the back and belly.
 
-**Belted** - Bt - a dominant allele that adds a white stripe across the body. 
+**Belt** - Bt - a dominant allele that adds a white stripe across the body. 
 
 **Blaze** - Bl - incomplete dominant allele that adds a white marking to the face. Two copies leads to a fully white head.
 
 **Brockling** - Bc - incomplete dominant allele that causes lighter patches of color around the eyes and face.
 
 **Legacy** - legacy genes that no longer spawn, but they do have newer alternatives. Only present in cows that are from older saves. The section only appears in the book if your cow has a legacy allele.
-* **Legacy Belted** - LBt - dominant allele that adds a white stripe across the body. Present on older versions of the mod.
+* **Legacy Belt** - LBt - dominant allele that adds a white stripe across the body. Present on older versions of the mod.
 * **Legacy Blaze** - LBl - incomplete dominant allele that adds a white marking to the face. Two copies leads to a fully white head. Present on older versions of the mod.
 * **Legacy Brockling** - LBc - dominant allele that causes lighter patches of color around the eyes and face. Present on older versions of the mod.
 
