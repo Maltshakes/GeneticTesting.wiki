@@ -4,6 +4,7 @@ With the Genetic Testing add-on mod, you can receive a summary about a particula
 
 Common Terminology:
 * Gene - A specific segment of an animal's DNA, which is made up of at least two alleles that determine what traits are expressed.
+* Polygene - A gene whose individual effect on a trait is too small to be observed on its own. Instead, it works in combination with many other independent genes to determine a single continuous, quantitative characteristic.
 * Allele - The different mutations possible for a gene. Some genes are only known to have two different alleles, but some animals in the mod have more than 15. Specific alleles are referenced in the book with short letter sequences, the full name can be found on the relevant wiki page.
 * Recessive - An allele that requires two copies to be able to be expressed. Usually uses lowercase letters when mentioned in the gene book.
 * Dominant - An allele that only requires one copy to be able to be expressed. Usually uses uppercase letters when mentioned in the gene book.
