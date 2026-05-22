@@ -19,6 +19,14 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 **Iridescence Intensity**  
 - The level of opacity of the iridescence, which is controlled by 2 polymorphic polygenes. This intensity is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of iridescence opacity possible and Max being the most possible.
 
+**Metallic** 
+* **Metallic** - + - incomplete dominant allele that gives bettas more shimmery, metallic-y iridescent scales. Causes copper coloration in expressed steel blue.
+* **Non Metallic** - nm - recessive allele that does not have the metallic phenotype.
+
+**Opaque** 
+* **Opaque** - Op - incomplete dominant allele that makes iridescence opaque white with mild hue. Also called pastel when heterozygous.
+* **Wildtype** - + - recessive allele that does not have the opaque phenotype.
+
 **Red**
 * **Red** - + - dominant allele that produces red pigment on the fish.
 * **Yellow** - nr1 - recessive allele that changes red pigment to yellow.
@@ -77,14 +85,6 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 **Blonde**
 * **Wildtype** - + - dominant allele that has normal pigment expression.
 * **Blonde** - b - recessive allele that removes black pigment, giving an overall pastel effect. 
-
-**Metallic** 
-* **Metallic** - + - incomplete dominant allele that gives bettas more shimmery, metallic-y iridescent scales. Causes copper coloration in expressed steel blue.
-* **Non Metallic** - nm - recessive allele that does not have the metallic phenotype.
-
-**Opaque** 
-* **Opaque** - Op - incomplete dominant allele that makes iridescence opaque white with mild hue. Also called pastel when heterozygous.
-* **Wildtype** - + - recessive allele that does not have the opaque phenotype.
 
 **Dragonscale** 
 * **Dragonscale** - Dr - incomplete dominant allele that produces thicker, metallic scales covering the iridescent layer of the body. Homozygous dragonscale lowers the health of the betta, and more copies lead to more spread. This spread is also affected by polygenes.
