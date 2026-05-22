@@ -3,7 +3,7 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 ### Color Genes
 
 _Betta layer dominance from top to bottom layer:_
-_Opaque > Blue (Iridescence) > Bloodred > Black/Brown > Red > Cellophane_
+_Opaque (White) > Blue (Iridescence) > Bloodred > Black/Brown > Red > Cellophane (White/Unpigmented)_
 
 _Blue Layer_
 
@@ -29,7 +29,7 @@ _Blue Layer_
 * **Non Metallic** - nm - recessive allele that does not have the metallic phenotype.
 
 **Opaque** 
-* **Opaque** - Op - incomplete dominant allele that makes iridescence opaque white with mild hue. Also called pastel when heterozygous.
+* **Opaque** - Op - incomplete dominant allele that turns iridescence into non-transparent white with mild hue. Also called pastel when heterozygous.
 * **Wildtype** - + - recessive allele that does not have the opaque phenotype.
 
 _Bloodred Layer_
@@ -67,7 +67,7 @@ _Black/Brown Layer_
 
 **Cambodian**
 * **Wildtype** - + - dominant allele that has normal pigment expression.
-* **Cambodian** - c - recessive allele that removes dark pigment, turning it white. Leaves red uneffected.
+* **Cambodian** - c - recessive allele that removes dark pigment, turning it white/unpigmented with slight transparency (cellophane). Leaves red uneffected.
 
 **Blonde**
 * **Wildtype** - + - dominant allele that has normal pigment expression.
