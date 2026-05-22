@@ -25,10 +25,10 @@
 * **Lavender** - lav - recessive allele that dilutes pigment to a pastel shade. Also gives the turtles ruby eyes. 
 
 **Darkness** 
-- The range of pigment darkeners present, which is controlled by 8 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Medium - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest amount of hue darkener possible and Max being the most.
+- The range of pigment darkeners present, which is controlled by 8 recessive polygenes. At the moment this scale reads off the genotype rather than phenotype, so you can have a turtle read as having a moderate amount of pigment darkeners despite not showing it, because of the recessive nature of the polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Medium - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest amount of hue darkener possible and Max being the most.
 
 **Golden** 
-- The range of yellow pigment present, which is controlled by 10 polygenes. This range is summarized on a scale of ... 
+- The range of yellow pigment present, which is controlled by 10 recessive polygenes. At the moment this scale reads off the genotype rather than phenotype, so you can have a turtle read as having a moderate amount of yellow despite not showing it, because of the recessive nature of the polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Medium - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest amount of yellow pigment possible, and Max being the most. 
 
 **Tortishell**
 * **Tortishell** - To - dominant allele that adds shading to the edges of the scutes based on the lighter color in the turtle's melanin/greenanin, leading to color gradients on the scutes themselves.
