@@ -2,6 +2,8 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 
 ### Color Genes
 
+
+
 _Blue Layer_
 
 **Iridescence** - co-dominant gene, resulting in three colors of blue with varying richness
@@ -135,10 +137,10 @@ _Markings_
 * **Wildtype** - + - recessive allele that prevents expression of any marble phenotype.
 
 **Opaque Marble Size**
-- The size/spread of the opaque marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of opaque marbling possible, and Max being the most possible.
+- The size/spread of the opaque marbling, controlled by 5 polygenes. Requires opaque to be expressed. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of opaque marbling possible, and Max being the most possible.
 
 **Opaque Marble Quality** 
-- The quality/cleanliness of the opaque marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of opaque marbling possible, and Max being the best quality possible.
+- The quality/cleanliness of the opaque marbling, controlled by 2 polymorphic polygenes. Requires opaque to be expressed. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of opaque marbling possible, and Max being the best quality possible.
 
 **Iri Marble Size** 
 - The size/spread of the iridescence marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of iridescence marbling possible, and Max being the most possible.
@@ -147,16 +149,16 @@ _Markings_
 - The quality/cleanliness of the iridescence marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of iridescence marbling possible, and Max being the best quality possible.
 
 **Bloodred Marble Size** 
-- The size/spread of the bloodred marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of bloodred marbling possible, and Max being the most possible.
+- The size/spread of the bloodred marbling, controlled by 5 polygenes. Requires bloodred to be expressed. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of bloodred marbling possible, and Max being the most possible.
 
 **Bloodred Marble Quality** 
-- The quality/cleanliness of the bloodred marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of bloodred marbling possible, and Max being the best quality possible.
+- The quality/cleanliness of the bloodred marbling, controlled by 2 polymorphic polygenes. Requires bloodred to be expressed. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of bloodred marbling possible, and Max being the best quality possible.
 
 **Black Marble Size** 
-- The size/spread of the black marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of black marbling possible, and Max being the most possible.
+- The size/spread of the brown/black marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of black marbling possible, and Max being the most possible.
 
 **Black Marble Quality** 
-- The quality/cleanliness of the black marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of black marbling possible, and Max being the best quality possible.
+- The quality/cleanliness of the brown/black marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of black marbling possible, and Max being the best quality possible.
 
 **Red Marble Size** 
 - The size/spread of the red marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of red marbling possible, and Max being the most possible.
