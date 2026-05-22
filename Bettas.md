@@ -135,7 +135,7 @@ _Markings_
 **Marble**
 * **Marble** - mb - incomplete dominant allele that produces a marbled or koi-like appearance. The cleanliness of the pattern, as well as the size/spread of the marble, is determined by polygenes. Also has different eye variants.
 * **Vanda** - v - incomplete dominant allele that is similar to marble, but only effects bloodred coloration and has its own distinct patterns. Also known as armageddon.
-* **Wildtype** - + - recessive allele that prevents expression of any marble phenotype.
+* **Wildtype** - + - recessive allele that does not express any marble phenotype.
 
 **Opaque Marble Size**
 - The size/spread of the opaque marbling, controlled by 5 polygenes. Requires opaque to be expressed. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of opaque marbling possible, and Max being the most possible.
