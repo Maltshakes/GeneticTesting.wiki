@@ -2,6 +2,8 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 
 ### Color Genes
 
+_Blue Layer_
+
 **Iridescence** - co-dominant gene, resulting in three colors of blue with varying richness
 * **Turquoise** - + - dominant allele which produces a blue-green color when two + alleles are present.
 * **Steel Blue** - bl - recessive allele which produces a grey-blue color when two bl alleles are present.
@@ -27,27 +29,7 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 * **Opaque** - Op - incomplete dominant allele that makes iridescence opaque white with mild hue. Also called pastel when heterozygous.
 * **Wildtype** - + - recessive allele that does not have the opaque phenotype.
 
-**Red**
-* **Red** - + - dominant allele that produces red pigment on the fish.
-* **Yellow** - nr1 - recessive allele that changes red pigment to yellow.
-* **Orange** - nr2 - recessive allele that changes red pigment to orange.
-
-**Red Body Area** 
-- The extent that the red spreads on the body, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of red spread possible on the body and Max being the most possible.
-
-**Red Fin Area** 
-- The extent that the red spreads on the fins, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of red spread possible on the fins and Max being the most possible.
-
-**Rufousing** 
-- The level of the red hue expressed, which is controlled by 10 polygenes. This level is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red hue possible, and Max being the most possible.
-
-**Extended Red**
-* **Extended Red** - Er - dominant allele that produces a fish with a solid red body instead of brown. 
-* **Wildtype** - + - recessive allele that does not have the extended red phenotype.
-
-**Red Mask**
-* **Red Mask** - R - incomplete dominant allele that covers the head with red pigment. More copies lead to more red coverage. Only expressed when extended red is present.
-* **Wildtype** - + - recessive allele that does not have the red mask phenotype
+_Bloodred Layer_
 
 **Bloodred**
 * **Bloodred** - BR - a dominant allele that adds a separate, darker form of red from traditional red. They can both be expressed at the same time.
@@ -70,6 +52,8 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 * **Bloodred Mask** - BR - incomplete dominant allele that covers the head with bloodred pigment. More copies lead to more bloodred coverage. Only expressed when extended bloodred is present.
 * **Wildtype** - + - recessive allele that does not have the bloodred mask phenotype.
 
+_Black/Brown Layer_
+
 **Melano Black** 
 * **Wildtype** - + - dominant allele that has normal pigment expression.
 * **Melano Black** - m - recessive allele that changes brown pigment to black. Causes infertility in females.
@@ -85,6 +69,32 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 **Blonde**
 * **Wildtype** - + - dominant allele that has normal pigment expression.
 * **Blonde** - b - recessive allele that removes black pigment, giving an overall pastel effect. 
+
+_Red Layer_
+
+**Red**
+* **Red** - + - dominant allele that produces red pigment on the fish.
+* **Yellow** - nr1 - recessive allele that changes red pigment to yellow.
+* **Orange** - nr2 - recessive allele that changes red pigment to orange.
+
+**Red Body Area** 
+- The extent that the red spreads on the body, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of red spread possible on the body and Max being the most possible.
+
+**Red Fin Area** 
+- The extent that the red spreads on the fins, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of red spread possible on the fins and Max being the most possible.
+
+**Rufousing** 
+- The level of the red hue expressed, which is controlled by 10 polygenes. This level is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red hue possible, and Max being the most possible.
+
+**Extended Red**
+* **Extended Red** - Er - dominant allele that produces a fish with a solid red body instead of brown. 
+* **Wildtype** - + - recessive allele that does not have the extended red phenotype.
+
+**Red Mask**
+* **Red Mask** - R - incomplete dominant allele that covers the head with red pigment. More copies lead to more red coverage. Only expressed when extended red is present.
+* **Wildtype** - + - recessive allele that does not have the red mask phenotype
+
+_Markings_
 
 **Dragonscale** 
 * **Dragonscale** - Dr - incomplete dominant allele that produces thicker, metallic scales covering the iridescent layer of the body. Homozygous dragonscale lowers the health of the betta, and more copies lead to more spread. This spread is also affected by polygenes.
@@ -124,17 +134,17 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 * **Vanda** - v - incomplete dominant allele that is similar to marble, but only effects bloodred coloration and has its own distinct patterns. Also known as armageddon.
 * **Wildtype** - + - recessive allele that prevents expression of any marble phenotype.
 
+**Opaque Marble Size**
+- The size/spread of the opaque marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of opaque marbling possible, and Max being the most possible.
+
+**Opaque Marble Quality** 
+- The quality/cleanliness of the opaque marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of opaque marbling possible, and Max being the best quality possible.
+
 **Iri Marble Size** 
 - The size/spread of the iridescence marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of iridescence marbling possible, and Max being the most possible.
 
 **Iri Marble Quality** 
 - The quality/cleanliness of the iridescence marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of iridescence marbling possible, and Max being the best quality possible.
-
-**Red Marble Size** 
-- The size/spread of the red marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of red marbling possible, and Max being the most possible.
-
-**Red Marble Quality** 
-- The quality/cleanliness of the red marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of red marbling possible, and Max being the best quality possible.
 
 **Bloodred Marble Size** 
 - The size/spread of the bloodred marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of bloodred marbling possible, and Max being the most possible.
@@ -148,11 +158,11 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 **Black Marble Quality** 
 - The quality/cleanliness of the black marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of black marbling possible, and Max being the best quality possible.
 
-**Opaque Marble Size**
-- The size/spread of the opaque marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of opaque marbling possible, and Max being the most possible.
+**Red Marble Size** 
+- The size/spread of the red marbling, controlled by 5 polygenes. The size is summarized on a scale of Min - Near Min - Super Low - Very Low - Low - Medium - High - Very High - Super High - Near Max - Max, with Min being the smallest size of red marbling possible, and Max being the most possible.
 
-**Opaque Marble Quality** 
-- The quality/cleanliness of the opaque marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of opaque marbling possible, and Max being the best quality possible.
+**Red Marble Quality** 
+- The quality/cleanliness of the red marbling, controlled by 2 polymorphic polygenes. The quality is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the lowest quality of red marbling possible, and Max being the best quality possible.
 
 ***
 
