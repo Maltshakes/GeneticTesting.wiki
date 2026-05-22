@@ -13,16 +13,19 @@ _Blue Layer_
 * _Royal Blue_ - +/bl - coloration which is a dark, rich blue. Requires one of each allele.
 
 **Iridescence Body Area** 
-- The extent that the iridescence spreads on the body, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence spread possible on the body and Max being the most possible.
+- The extent that the iridescence spreads on the body, which is controlled by 2 recessive polygenes. 
+- While this extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence spread possible on the body and Max being the most possible, there are only three possible phenotypes due to the recessive nature of the polygenes.
 
 **Iridescence Fin Area** 
-- The extent that the iridescence spreads on the fins, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence spread possible on the fins and Max being the most possible.
+- The extent that the iridescence spreads on the fins, which is controlled by 2 recessive polygenes. 
+- While this extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of iridescence spread possible on the fins and Max being the most possible, there are only three possible phenotypes due to the recessive nature of the polygenes.
 
 **Iridescence Hue** 
 - The level of the blue hue expressed, which is controlled by 10 polygenes. This level is summarized on a scale of Lightest - Near Lightest - Ultra Light - Super Light - Very Light - Light - Med-Light - Medium - Med-Dark - Dark - Very Dark - Super Dark - Ultra Dark - Near Darkest - Darkest, with Lightest being the least amount of iridescence hue possible (also referred to as green), and Darkest being the most possible.
 
 **Iridescence Intensity**  
-- The level of opacity of the iridescence, which is controlled by 2 polymorphic polygenes. This intensity is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of iridescence opacity possible and Max being the most possible.
+- The level of opacity of the iridescence, which is controlled by 2 recessive polymorphic polygenes. 
+- While this intensity is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of iridescence opacity possible and Max being the most possible, there are only three possible phenotypes due to the recessive nature of the polygenes.
 
 **Metallic** 
 * **Metallic** - + - incomplete dominant allele that gives bettas more shimmery, metallic-y iridescent scales. Causes copper coloration in expressed steel blue.
@@ -116,7 +119,8 @@ _Markings_
 * **Wildtype** - + - recessive allele that does not have the masked iridescence phenotype.
 
 **Masked Iridescence Area** 
-- The extent of the masked iridescence spread expressed, which is controlled by 3 polygenes. This extent is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of masked iridescence area possible and max being the highest amount possible. 
+- The extent of the masked iridescence spread expressed, which is controlled by 3 recessive polygenes. 
+- While this extent is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of masked iridescence area possible and max being the highest amount possible, there are only four possible phenotypes due to the recessive nature of the polygenes.
 
 **Iridescence Rims** 
 * **Iridescence Rims** - R - dominant gene that adds an iridescent edge to the fins and tail.
