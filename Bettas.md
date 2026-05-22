@@ -32,13 +32,13 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 * **Yellow** - nr1 - recessive allele that changes red pigment to yellow.
 * **Orange** - nr2 - recessive allele that changes red pigment to orange.
 
-**Red Body Area** - 
+**Red Body Area** 
 - The extent that the red spreads on the body, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of red spread possible on the body and Max being the most possible.
 
-**Red Fin Area** -
+**Red Fin Area** 
 - The extent that the red spreads on the fins, which is controlled by 2 polygenes. This extent is summarized on a scale of Min - Low - Medium - High - Max, with Min being the least amount of red spread possible on the fins and Max being the most possible.
 
-**Rufousing** - 
+**Rufousing** 
 - The level of the red hue expressed, which is controlled by 10 polygenes. This level is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red hue possible, and Max being the most possible.
 
 **Extended Red**
@@ -102,7 +102,7 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 * **Masked Iridescence** - M - dominant allele that only expresses when a betta has full spread or dragonscale and allows these genes to spread onto the head. The extent of the spread is controlled by masked iridescence area polygenes.
 * **Wildtype** - + - recessive allele that does not have the masked iridescence phenotype.
 
-**Masked Iridescence Area** -
+**Masked Iridescence Area** 
 - The extent of the masked iridescence spread expressed, which is controlled by 3 polygenes. This extent is summarized on a scale of Min - Near Min - Low - Medium - High - Near Max - Max, with Min being the least amount of masked iridescence area possible and max being the highest amount possible. 
 
 **Iridescence Rims** 
