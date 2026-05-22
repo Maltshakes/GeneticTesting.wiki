@@ -2,8 +2,8 @@ _Bettas are only available if you have the [Genetic Bettas](https://www.cursefor
 
 ### Color Genes
 
-_Betta layer dominance from top to bottom layer:_
-_Opaque (White) > Blue (Iridescence) > Bloodred > Black/Brown > Red > Cellophane (White, Unpigmented, Transparent)_
+_Betta layer dominance from top to bottom layer:
+Opaque (White) > Blue (Iridescence) > Bloodred > Black/Brown > Red > Cellophane (White, Unpigmented, Transparent)_
 
 _Blue Layer_
 
