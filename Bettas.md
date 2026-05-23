@@ -74,7 +74,7 @@ _Black/Brown Layer_
 
 **Blonde**
 * **Wildtype** - + - dominant allele that has normal pigment expression.
-* **Blonde** - b - recessive allele that removes black pigment, giving an overall pastel effect. 
+* **Blonde** - b - recessive allele that lighens all pigment, giving an overall pastel effect. 
 
 _Red Layer_
 
