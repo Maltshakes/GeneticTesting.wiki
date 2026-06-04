@@ -10,7 +10,7 @@ _A "+" is shorthand for the wildtype allele_
 
 **Agouti** (listed in order of dominance)
 * **Agouti** - + - dominant allele that gives the wildtype appearance.
-* **Tan** - t - recessive allele that gives a black coat with brown undersides. Also referred to as otter.
+* **Tan** - t - recessive allele that gives a black coat with brown undersides. Also expresses if the rabbit is het tan and het self. Also referred to as otter.
 * **Self** - a - recessive allele that gives a black coat.
 
 **Color**
