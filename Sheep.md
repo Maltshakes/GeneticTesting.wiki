@@ -7,7 +7,6 @@
 
 **Agouti**
 * **Dominant White/Tan** - Wt - dominant allele that is also dominant over all other agouti alleles, results in a white to cream colored sheep. 
-* **Recessive Black** - a - recessive allele that results in a solid black sheep.
 * **Grey** - G - co-dominant with other agoutis (except Wt and a). Results in a sheep with white to grey wool on their body, but not their legs or head. Homo G sheep will have a black head and legs alongside the grey body.
 * **Blackbelly** - B, B1, B2, B3, B4, and B5 - co-dominant with other agoutis (except Wt and a). Also known as badgerface and katmoget. Each blackbelly allele has slight variations, but each results in lighter top body with dark undersides, inner ears, and face stripes. B4 and B5 can express mealy if its present.
 * **Wild Mouflon** - + - co-dominant with other agoutis (except Wt and a). The natural color of wild sheep.
@@ -17,6 +16,7 @@
 * **English Blue** - EB - co-dominant with other agoutis (except Wt and a). English blue is very dark. The lips, ear edges, and tear drop marks are the only area without pattern colour and the back area is lightly coloured.
 * **Blue German** - BLG - co-dominant with other agoutis (except Wt and a). Blue German is similar to English Blue but not as dark on the back area.
 * **Light Blue** - LBL - co-dominant with other agoutis (except Wt and a). Light Blue is similar to Blue German but with even lighter back and stomach area.
+* **Recessive Black** - a - recessive allele that results in a solid black sheep.
 
 **Chocolate**
 * **Wildtype** - + - dominant allele that has normal pigment production.
