@@ -1,7 +1,7 @@
 ### Color Genes
 
 **Extension** (listed in order of dominance)
-* **Dominant Black** - D - dominant allele that results in an all black sheep.
+* **Dominant Black** - D - dominant allele that results in an all black sheep. Also dominant over all agouti.
 * **Wildtype** - + - dominant allele that gives a wildtype appearance.
 * **Recessive Red** - e - recessive allele that dilutes black pigment to a reddish brown color.
 
