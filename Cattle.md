@@ -48,7 +48,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 
 **Rufousing** 
 
-- The range of the red pigment expressed, which is controlled by 20 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red pigment possible and max being the highest amount possible.
+- The range of the red pigment expressed, which is controlled by 20 polygenes. This range is summarized on a scale of Min - Near Min - Ultra Low - Super Low - Very Low - Low - Med-Low - Medium - Med-High - High - Very High - Super High - Ultra High - Near Max - Max, with Min being the least amount of red pigment possible (looking more yellow) and max being the highest amount possible (a rich burgundy).
 
 **Red Shading** 
 
