@@ -10,7 +10,7 @@ _In the mod, males carry two alleles for each sex-linked gene, while females car
 
 **Chocolate**
 * **Wildtype** - + - dominant allele that has normal pigment production.
-* **Chocolate** - c - recessive allele that dilutes black pigment to a rich brown.
+* **Chocolate** - c - recessive allele that dilutes black pigment to a rich brown and causes brown eyes.
 
 **Barred**
 * **Wildtype** - + - dominant allele that has normal pigment production.
