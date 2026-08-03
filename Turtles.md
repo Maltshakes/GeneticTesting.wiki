@@ -6,7 +6,7 @@
 
 **Axanthic**
 * **Wildtype** - + - dominant allele that has normal pigment production.
-* **Axanthic** - ax - recessive allele that removes all yellow pigment. 
+* **Axanthic** - ax - recessive allele that removes all yellow pigment. If combined with albino, gives ruby eyes and a whiter coloration.
 
 **Melanized**
 * **Melanized** - m - incomplete dominant allele that darkens the turtle with each copy present.
