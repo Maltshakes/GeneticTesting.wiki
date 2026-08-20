@@ -6,7 +6,7 @@ _A "+" is shorthand for the wildtype allele_
 * **Steel** - S - incomplete dominant allele that gives a darker coat with each copy of the allele.
 * **Wildtype** - + - dominant allele that gives the wildtype appearance.
 * **Brindle** - j - recessive allele that gives a red and black coloration. Also referred to as tri-color or harlequin.
-* **Recessive Red** - e - recessive allele that gives a mostly red coat. Also known as non-extension.
+* **Recessive Red** - e - recessive allele that gives a mostly red coat. Also known as non-extension. Its appearance slightly differs based on the agouti genes.
 
 **Agouti** (listed in order of dominance)
 * **Agouti** - + - dominant allele that gives the wildtype appearance.
