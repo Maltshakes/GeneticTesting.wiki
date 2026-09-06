@@ -3,6 +3,7 @@ The Genetic Animals mod adds genetics to vanilla animals, making each animal uni
 With the Genetic Testing add-on mod, you can receive a summary about a particular GA animal's genetics by using a vanilla book on them. The documentation in this wiki will help you understand even more specifics about the genes your animals possess. Please use the table of contents on the right-hand side to browse the available information.
 
 Common Terminology:
+* Wildtype - The normal/standard version of the gene found in nature, designated by a "+" in the gene book. 
 * Gene - A specific segment of an animal's DNA, which is made up of at least two alleles that determine what traits are expressed.
 * Polygene - A gene whose individual effect on a trait is too small to be observed on its own. Instead, it works in combination with many other independent genes to determine a single continuous, quantitative characteristic.
 * Allele - The different mutations possible for a gene. Some genes are only known to have two different alleles, but some animals in the mod have more than 15. Specific alleles are referenced in the book with short letter sequences, the full name can be found on the relevant wiki page.
