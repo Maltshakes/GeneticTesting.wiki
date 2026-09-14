@@ -36,7 +36,7 @@
 * **Wildtype** - + - recessive allele that does not express the tamsworth phenotype. 
 
 **KITLG**
-* **KITLG** - P - incomplete dominant allele that increases the size of black spots on partial extension pigs. One copy results in much larger spots, while two copies result in them becoming so large they cover the majority of the pig, leaving only the nose, tail, and feet uncovered.
+* **KITLG** - P - incomplete dominant allele that increases the size of black spots on partial extension pigs. One copy results in much larger spots, while two copies result in them becoming so large they cover the majority of the pig, leaving only the nose, tail, and feet uncovered. Also known as All Spots.
 * **Wildtype** - + - recessive allele that does not express the KITLG phenotype. 
 
 **Wideband**
