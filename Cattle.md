@@ -10,7 +10,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 * **Masked** - M - dominant allele that only expresses if the cow has whitebelly or fawn.
 * **Black-Red** - BR - dominant allele, calf is born red and turns solid black as they mature.
 * **Wildtype** - + - dominant allele that gives the wildtype appearance if agouti is also wildtype.
-* **(Recessive) Red** - e - most recessive allele on extension, gives the cow a solid red coat. Combining het recessive red and het simmental brightens the coat color slightly.
+* **(Recessive) Red** - e - most recessive allele on extension, gives the cow a solid red coat. Combining het recessive red and het simmental brightens the simmental color slightly.
 
 **Agouti** (listed in order of dominance)
 * **Brindle** - BR - most dominant allele on Agouti, causes a striped red and black coat.
@@ -25,7 +25,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 * **Wildtype** - + - recessive allele that does not express the solid red phenotype.
 
 **Dilute**
-* **Simmental** - S - incomplete dominant allele that dilutes black to dark brown and red to light brown. Stronger effect with two copies which leads to more grey coloration. Combining het recessive red and het simmental brightens the coat color slightly.
+* **Simmental** - S - incomplete dominant allele that dilutes black to dark brown and red to light brown. Stronger effect with two copies which leads to more grey coloration. Combining het recessive red and het simmental brightens the simmental color slightly.
 * **Charolois** - C - incomplete dominant allele that dilutes black to light gray and red to light cream. Stronger effect with two copies which leads to a white/off-white coloration.
 * **Wildtype** - + - recessive allele that does not express any dilute phenotype.
 
