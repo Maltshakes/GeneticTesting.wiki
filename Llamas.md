@@ -33,7 +33,48 @@
 ***
 
 ### Other Body Traits
-Testing coming in future update
+
+**Endurance**
+- **Wildtype** - + - normal size expression, health, and carrying capacity.
+- **Strong1** - E1 - incomplete dominant allele that increases body size, carrying capacity, and health. Carrying capacity and health increase is stronger if het E1, het E2.
+- **Strong2** - E2 - incomplete dominant allele that increases carrying capacity, and health, and greatly increases body size. Carrying capacity and health increase is stronger if het E1, het E2.
+
+**Strength**
+- **Wildtype** - + - normal size expression and chest carrying capacity.
+- **Strong1** - S1 - incomplete dominant allele that increases body size and chest carrying capacity. Carrying capacity increase is stronger if het S1, het S2.
+- **Strong2** - S2 - incomplete dominant allele that increases chest carrying capacity and greatly increases body size. Carrying capacity increase is stronger if het S1, het S2.
+
+**Power**
+- **Wildtype** - + - normal carrying capacity.
+- **Strong1** - P1 - incomplete dominant allele that increases carrying capacity. Carrying capacity increase is stronger if het P1, het P2.
+- **Strong2** - P2 - incomplete dominant allele that increases carrying capacity. Carrying capacity increase is stronger if het P1, het P2.
+
+**Health**
+- Determines the size of the llama's health pool, which is controlled by 3 polymorphic polygenes.
+
+**Banana Ears** 
+- **Wildtype** - + - most dominant allele that causes straight ears, also known as No Banana.
+- **Banana** - B - dominant allele that causes curved ears.
+- **Bananaless** - bl - recessive allele that causes straight ears. 
+
+**Suri**
+- **Wildtype** - + - normal coat expression.
+- **Suri** - su - recessive allele that causes a coat with long stringy hairs. In game it appears as a rougher/greyer coat texture overlay.
+
+**Coat Length**
+- **Wildtype** - + - normal coat length expression.
+- **Longer** - L - co dominant allele that increases the coat length slightly with each copy.
+- **Longest** - LT - co dominant allele that greatly increases the coat length with each copy.
+
+**Coat Supressor**
+- **Wildtype** - + - normal coat length expression.
+- **Shorter** - S - incomplete dominant allele that shortens the coat length with each copy.
+
+**Coat Amplifier**
+- **Wildtype** - + - normal coat length expression.
+- **Longer** - am - recessive allele that increases the coat length.
+
+_These three coat genes all influence each other, for the longest coat you want LT/LT, am/am, and no coat supressor. _
 
 ***
 
