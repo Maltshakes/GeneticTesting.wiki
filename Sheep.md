@@ -13,7 +13,7 @@
 * **Mouflon** - T - co-dominant with other agoutis (except Wt and a). Also known as black and tan, reverse badger, reverse badgerface, gulmoget. Results in a black body with brown underside, eye brow spots, and inner ears.
 * **Light Mouflon** - LBF - co-dominant with other agoutis (except Wt and a). Dark patterning with light belly and leg coloring.
 * **Paddington Blue** - PBL - co-dominant with other agoutis (except Wt and a). Paddington blue is very nearly solid patterned and when homozygous can be easily mistaken for recessive black. 
-* **English Blue** - EB - co-dominant with other agoutis (except Wt and a). English blue is very dark. The lips, ear edges, and tear drop marks are the only area without pattern colour and the back area is lightly coloured.
+* **English Blue** - EB - co-dominant with other agoutis (except Wt and a). English blue is very dark. The lips, ear edges, and tear drop marks are the only area without pattern color and the back area is lightly colored.
 * **Blue German** - BLG - co-dominant with other agoutis (except Wt and a). Blue German is similar to English Blue but not as dark on the back area.
 * **Light Blue** - LBL - co-dominant with other agoutis (except Wt and a). Light Blue is similar to Blue German but with even lighter back and stomach area.
 * **Recessive Black** - a - recessive allele that results in a solid black sheep.
@@ -93,7 +93,7 @@
 - **Wildtype** - + - recessive allele that has normal wool expression on the face.
 
 **Shedding**
-- **Shedding** - SH - dominant allele that enables sheep shearing with bare hands rather than with shears. Only works once the sheep's wool is fully grown. They also occassionally drop the wool themselves.
+- **Shedding** - SH - dominant allele that enables sheep shearing with bare hands rather than with shears. Only works once the sheep's wool is fully grown. They also occasionally drop the wool blocks on the ground.
 - **Wildtype** - + - recessive allele that has normal non-shedding wool expression.
 
 **HOXB13**
