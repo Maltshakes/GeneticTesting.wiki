@@ -48,7 +48,61 @@ _A "+" is shorthand for the wildtype allele_
 ***
 
 ### Other Body Traits
-Testing coming in future update
+
+**Lions Mane**
+- **Lions Mane** - M - incomplete dominant allele that adds neck fur that resembles a lion's mane. More copies leads to a thicker mane.
+- **Wildtype** - + - normal neck fur expression.
+
+**Angora**
+- **Wildtype** - + - normal coat expression.
+- **Angora** - l - recessive allele that allows longer hair on the body. In game this looks like a lighter colored body. Fur length polygenes determine just how long the coat grows. Angora will prevent the expression of Rex. 
+
+**Rex**
+- **Wildtype** - + - normal coat expression.
+- **Rex** - r - recessive allele that causes a plush, velvet-like coat. In game this looks like a completely smooth coat.
+
+**Satin**
+- **Wildtype** - + - normal coat expression.
+- **Satin** - sa - recessive allele that gives the coat a glossy sheen. 
+
+**Dwarfism**
+- **Wildtype** - + - normal size expression.
+- **Dwarfism** - Dw - incomplete dominant allele that reduces the overall size of the rabbit. Easily identified by their two pixel long snoot. Two copies are lethal.
+
+**Size Tendency**
+- **Wildtype** - + - normal body size expression.
+- **Small** - 
+- **Small2** -
+- **Big** -
+- **Extra Large** -
+
+**Size Enhancer**
+- **Wildtype** - + - normal body size expression.
+- **Small** - 
+- **Big** - 
+
+**Ear Length Bias**
+- **Wildtype** - + - normal ear expression.
+- **Shorter** - 
+- **Longer** - 
+
+**Lop 1**
+- **Wildtype** - + - normal ear expression.
+- **Half Lop** - hl - 
+- **Lop1** - l1 -
+
+**Lop 2**
+- **Wildtype** - + - normal ear expression.
+- **Lop2** - l2 -
+
+**Longer Ears**
+- **Wildtype** - + - normal ear expression.
+- **Longer Ears** - lr -
+- **Longest Ears** - lt -
+
+_Known combinations to get lops: Homo lop1 + homo lop2, Het/homo longest ears + homo lop1 + homo lop2, Homo longest ears + het/homo half lop + homo lop2 (less floppy ears), Homo longer ears + homo lop1 + homo lop2._
+
+_Known combinations to get half lops: Homo longest ears + homo lop1, Homo longer ears + het/homo half lop + homo lop2, Homo longer ears + het half lop + lop1 + homo lop2._
 
 ***
 
