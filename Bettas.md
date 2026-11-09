@@ -74,7 +74,7 @@ _Black/Brown Layer_
 
 **Blonde**
 * **Wildtype** - + - dominant allele that has normal pigment expression.
-* **Blonde** - b - recessive allele that lighens all pigment, giving an overall pastel effect. 
+* **Blonde** - b - recessive allele that lightens all pigment, giving an overall pastel effect. 
 
 _Red Layer_
 
@@ -138,7 +138,7 @@ _Markings_
 
 **Marble**
 * **Marble** - mb - incomplete dominant allele that produces a marbled or koi-like appearance. The cleanliness of the pattern, as well as the size/spread of the marble, is determined by polygenes. Also has different eye variants.
-* **Vanda** - v - incomplete dominant allele that is similar to marble, but only effects bloodred coloration and has its own distinct patterns. Also known as armageddon.
+* **Vanda** - v - incomplete dominant allele that is similar to marble, but only effects bloodred coloration and has its own distinct patterns. Also known as Armageddon.
 * **Wildtype** - + - recessive allele that does not express any marble phenotype.
 
 **Opaque Marble Size**
@@ -185,7 +185,7 @@ _Markings_
 - **Biggest** - Bt - incomplete dominant allele that greatly increases the size of expressed dumbo fins with each copy.
 
 **Veiltail**
-- **Wildtype** - + - normal fin length expression, also known as plakat.
+- **Wildtype** - + - normal fin length expression, also known as Plakat.
 - **Veiltail** - VT - dominant allele that increases the length of the fins, giving them a downward, flowing shape. Does not show in females.
 
 **Halfmoon**
@@ -198,7 +198,7 @@ _Markings_
 
 **Crowntail**
 - **Wildtype** - + - normal fin shape expression.
-- **Crowntail** - Cr - incomplete dominant allele that causes reduced webbing and more pronouced spikes on the fins.
+- **Crowntail** - Cr - incomplete dominant allele that causes reduced webbing and more pronounced spikes on the fins.
 
 **Giant Size** 
 - **Wildtype** - + - no effect on body size expression.
