@@ -194,7 +194,7 @@ _Markings_
 
 **Doubletail**
 - **Wildtype** - + - normal fin shape expression.
-- **Doubletail** - dt - recessive allele that splits the rear tail fin. Homozygotes have less health than normal.
+- **Doubletail** - dt - recessive allele that splits the rear tail fin in half, seemingly doubling the amount of tails. Homozygotes have less health than normal.
 
 **Crowntail**
 - **Wildtype** - + - normal fin shape expression.
