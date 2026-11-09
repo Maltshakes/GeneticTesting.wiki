@@ -174,7 +174,41 @@ _Markings_
 ***
 
 ### Other Body Traits
-Testing coming in future update
+
+**Dumbo** 
+- **Wildtype** - + - normal fin size expression
+- **Dumbo** - du - recessive allele that increases the size of the pectoral fins.
+
+**Dumbo Size**
+- **Wildtype** - + - normal dumbo size expression.
+- **Bigger** - Bg - incomplete dominant allele that increases the size of expressed dumbo fins with each copy.
+- **Biggest** - Bt - incomplete dominant allele that greatly increases the size of expressed dumbo fins with each copy.
+
+**Veiltail**
+- **Wildtype** - + - normal fin length expression, also known as plakat.
+- **Veiltail** - VT - dominant allele that increases the length of the fins, giving them a downward, flowing shape. Does not show in females.
+
+**Halfmoon**
+- **Wildtype** - + - normal fin shape expression.
+- **Halfmoon** - Hm - incomplete dominant allele that gives the fins a wider, fan-like appearance. The size of the fins increases with each copy.
+
+**Doubletail**
+- **Wildtype** - + - normal fin shape expression.
+- **Doubletail** - dt - recessive allele that splits the rear tail fin. Homozygotes have less health than normal.
+
+**Crowntail**
+- **Wildtype** - + - normal fin shape expression.
+- **Crowntail** - Cr - incomplete dominant allele that causes reduced webbing and more pronouced spikes on the fins.
+
+**Giant Size** 
+- **Wildtype** - + - no effect on body size expression.
+- **Giant** - Gt - incomplete dominant allele that increases the body size with each copy.
+
+**Size Adder** 
+- Increase the overall size of the body, controlled by a dominant polymorphic gene. Higher numbers lead to larger size, max of 5. 
+
+**Size Reducer**
+- Decreases the overall size of the body, controlled by a dominant polymorphic gene. Higher numbers lead to smaller size, max of 5. 
 
 ***
 
