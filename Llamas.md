@@ -74,7 +74,7 @@
 - **Wildtype** - + - normal coat length expression.
 - **Longer** - am - recessive allele that increases the coat length.
 
-_These three coat genes all influence each other, for the longest coat you want LT/LT, am/am, and no coat supressor._
+_These last three coat genes all influence each other, for the longest coat you want LT/LT, am/am, and no coat supressor._
 
 ***
 
