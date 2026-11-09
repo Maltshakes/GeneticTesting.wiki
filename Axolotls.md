@@ -86,7 +86,32 @@ _Note on Extra Pigments_:
 ***
 
 ### Other Body Traits
-Testing coming in future update
+
+**Greater Gills 1**
+- Wildtype - + - normal gill size expression.
+- Greater Gills 1 - g1 - recessive allele that increases the size of the gills. 
+
+**Greater Gills 2**
+- Wildtype - + - normal gill size expression.
+- Greater Gills 2 - g2 - recessive allele that increases the size of the gills. 
+
+_Max sized gills requires homozygous expression of both g1 and g2._
+
+**Size Enhancer**
+- Increase the overall size of the body, controlled by a dominant polymorphic gene. Higher numbers lead to larger size, with the highest number possible being 5. 
+
+**Miniature**
+- Polymorphic recessive gene that reduces the overall size of the body. Higher numbers lead to smaller size, with the highest number possible being 10.
+
+_The largest possible axolotls will have a Size Adder of 5/5 and Miniature size of 1/1. The smallest possible axolotls will have a Size Adder of 1/1 and Miniature size of 10/10._
+
+**Long Body**
+- Wildtype - + - normal body length expression.
+- Long Body - lb - recessive allele that causes the axolotl to have a longer body length.
+
+**Long Tail**
+- Wildtype - + - normal tail length expression.
+- Long Tail - Lt - incomplete dominant allele that increases the length of the tail with each copy. 
 
 ***
 
