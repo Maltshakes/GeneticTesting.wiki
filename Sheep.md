@@ -69,7 +69,68 @@
 ***
 
 ### Other Body Traits
-Testing coming in future update
+
+**Polled**
+- **Wildtype** - + - dominant allele has normal horn expression for rams and ewes.
+- **Polled** - Po - incomplete dominant allele that reduces horn expression. Heterzygotes have scurs, which are smaller, less developed horns.
+- **Sex-limited Polled** - l - recessive allele that reduces horn expression in ewes. Rams will still have horns.
+
+**Poly-Horned**
+- **Poly-Horned** - F - dominant allele (for the most part) that allows expression of multiple sets of horns. Rams and homozygotes have a higher chance of showing this gene, but its not guaranteed as there is still a chance it won't express. Rams expressing this gene will have larger horns than ewes.
+- **Wildtype** - + - recessive allele that results in normal horn expression.
+
+**Face Wool**
+- **Face Wool** - FW - dominant allele that allows expression of more wool on the face of the sheep. The amount of face wool is controlled by the face wool extension genes.
+- **Wildtype** - + - recessive allele that has no wool expression on the face.
+
+**Face Wool Extension 1** (aka FW Ext.1)
+- **Extended** - EX1 - dominant allele that increases the amount of wool on the face of the sheep. Only expresses if the face wool allele is present.
+- **Wildtype** - + - dominant allele that has normal wool expression on the face.
+- **Limiter** - li - recessive allele that reduces the amount of wool on the face. 
+
+**Face Wool Extension 2** (aka FW Ext.2)
+- **Extended** - EX2 - incomplete dominant allele that increases the amount of wool on the face of the sheep with each copy. Only expresses if the face wool allele is present.
+- **Wildtype** - + - recessive allele that has normal wool expression on the face.
+
+**Shedding**
+- **Shedding** - SH - dominant allele that enables sheep shearing with bare hands rather than with shears. Only works once the sheep's wool is fully grown. They also occassionally drop the wool themselves.
+- **Wildtype** - + - recessive allele that has normal non-shedding wool expression.
+
+**HOXB13**
+- **Wildtype** - + - normal tail length expression.
+- **HOXB13** - Ho - co-dominant allele that makes the tail longer with each copy.
+
+**TBXT**
+- **Wildtype** - + - normal tail length and width expression.
+- **TBXT** - TB - dominant allele that makes the tail wider and shortens the tail.
+
+**PDGFD**
+- **Wildtype** - + - normal tail width expression.
+- **PD** - dominant allele that makes the tail wider.
+
+**IBH**
+- **Wildtype** - + - normal tail width expression.
+- **IBH** - IB - dominant allele that makes the tail wider. 
+
+**Miniature**
+- **Wildtype** - + - dominant allele that has normal body size expression.
+- **Miniature** - Mi - incomplete dominant allele that reduces the overall size of the sheep with each copy.
+
+**Size Inhibitor 1**
+- **Wildtype** - + - no effect on size expression.
+- **Smaller** - Sr - incomplete dominant allele that reduces the overall body size with each copy.
+- **Smallest** - St - incomplete dominant allele that greatly reduces the overall body size with each copy. 
+
+**Size Inhibitor 2**
+- **Wildtype** - + -  no effect on size expression.
+- **Smaller** - Sr - incomplete dominant allele that reduces the overall body size with each copy.
+- **Smallest** - St - incomplete dominant allele that greatly reduces the overall body size with each copy. 
+
+**Size Reducer**
+- Decreases the overall size of the body, controlled by a dominant polymorphic gene. Higher numbers lead to smaller size, max of 15. 
+
+**Size Adder** 
+- Increase the overall size of the body, controlled by a dominant polymorphic gene. Higher numbers lead to larger size, max of 15. 
 
 ***
 
