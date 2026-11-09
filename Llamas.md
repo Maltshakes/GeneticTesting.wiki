@@ -59,7 +59,7 @@
 
 **Suri**
 - **Wildtype** - + - normal coat expression.
-- **Suri** - su - recessive allele that causes a coat with long stringy hairs. In game it appears as a rougher/greyer coat texture overlay.
+- **Suri** - su - recessive allele that causes a coat with long stringy hairs. In game it appears as a rougher/greyer coat texture overlay. The woolly parts of the body also hang a little lower. 
 
 **Coat Length**
 - **Wildtype** - + - normal coat length expression.
