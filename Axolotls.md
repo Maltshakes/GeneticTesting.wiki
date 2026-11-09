@@ -2,7 +2,7 @@
 
 **Albino**
 * **Wildtype** - + - dominant allele that has normal pigment expression.
-* **Albino** - a - recessive allele that removes all natural black pigment, producing a golden yellow axolotl. When combined with leucistic they will also get orange eyes. 
+* **Albino** - a - recessive allele that removes all natural black pigment, producing a golden yellow axolotl with orange eyes. When combined with leucistic they will still have orange eyes. 
 
 **Axanthic**
 * **Wildtype** - + - dominant allele that has normal pigment expression.
