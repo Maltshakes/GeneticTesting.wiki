@@ -102,7 +102,7 @@ _A "+" is shorthand for the wildtype allele_
 
 _Known combinations to get lops: Homo lop1 + homo lop2, Het/homo longest ears + homo lop1 + homo lop2, Homo longest ears + het/homo half lop + homo lop2 (less floppy ears), Homo longer ears + homo lop1 + homo lop2._
 
-_Known combinations to get half lops: Homo longest ears + homo lop1, Homo longer ears + het/homo half lop + homo lop2, Homo longer ears + het half lop + lop1 + homo lop2._
+_Known combinations to get half lops: Homo longest ears + homo lop1, Homo longer ears + het/homo half lop + homo lop2, Homo longer ears + het half lop + het lop1 + homo lop2._
 
 ***
 
