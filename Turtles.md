@@ -72,7 +72,7 @@
 - The extent to which that the body size is reduced, which is controlled by 4 recessive polygenes.
 - This extent is summarized on a scale of Min - Near Min - Very Low - Low - Medium - High - Very High - Near Max - Max, with Min being the least amount of miniaturization possible and Max being the most possible. While there would be 5 phenotypes, overall size can be influenced further by the size adder genes. 
 
-_These size genes all interact with each other. The largest possible turtles will have Max Size Adder and Min Miniature genes. The smallest possible turtles will have Min Size Adder and Max Minature genes._
+_These size genes all interact with each other. The largest possible turtles will have Max Size Adder and Min Miniature genes. The smallest possible turtles will have Min Size Adder and Max Miniature genes._
 
 ***
 
