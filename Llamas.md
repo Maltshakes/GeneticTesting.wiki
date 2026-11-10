@@ -53,8 +53,8 @@
 - Determines the size of the llama's health pool, which is controlled by 3 polymorphic polygenes.
 
 **Banana Ears** 
-- **Wildtype** - + - most dominant allele that causes straight ears, also known as No Banana.
-- **Banana** - B - dominant allele that causes curved ears.
+- **No Banana** - NB - most dominant allele that causes straight ears.
+- **Wildtype** - + - dominant allele that causes curved ears, also known as Banana ears.
 - **Bananaless** - bl - recessive allele that causes straight ears. 
 
 **Suri**
