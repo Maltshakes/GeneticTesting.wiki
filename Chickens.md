@@ -71,6 +71,10 @@ _In the mod, males carry two alleles for each sex-linked gene, while females car
 * **Wildtype** - + - dominant allele that has normal pigment production.
 * **Cream** - ig - recessive allele that turns gold or red into a pale yellow, cream, or off-white color. Also known as inhibitor of gold.
 
+**Hen Feathering**
+- **Hen Feathering** - HF - dominant allele that causes roosters to have the female plummage. Does not affect hens. Also known as Henny Feathering. 
+- **Wildtype** - + - normal plummage expression.
+
 **Dominant White**
 * **Dominant White** - I - co-dominant allele that changes black pigment to white. One copy results in some white coloration with some leakage. Two copies is all black pigment is now white, and the chicken has golden eyes.
 * **Dun** - D - co-dominant allele that changes black pigment to brown. Each copy increases the effect.
