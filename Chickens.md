@@ -13,7 +13,7 @@ _In the mod, males carry two alleles for each sex-linked gene, while females car
 * **Chocolate** - c - recessive allele that dilutes black pigment to a rich brown and causes brown eyes.
 
 **Barred**
-* **Barred** - b - incomplete dominant allele that produces a white striped pattern. Roosters can have two copies which leads to more stripes.
+* **Barred** - B - incomplete dominant allele that produces a white striped pattern. Roosters can have two copies which leads to more stripes.
 * **Wildtype** - + - normal pigment production.
 
 **Fibromelanin Suppressor**
