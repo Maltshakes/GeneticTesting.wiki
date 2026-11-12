@@ -92,7 +92,7 @@ Mooshrooms and mooblooms share the same genetics as cows, except the colors are 
 * **Wildtype** - + - recessive allele that does not express the blaze phenotype.
 
 **Brockling**
-* **Brockling** - Bc - incomplete dominant allele that causes patches of color around any white patches on the eyes and face.
+* **Brockling** - Bc - incomplete dominant allele that causes patches of color around any white spotting on the eyes and face.
 * **Wildtype** - + - recessive allele that does not express the brockling phenotype.
 
 **Legacy** - legacy genes that no longer spawn, but they do have newer alternatives. Only present in cows that are from older saves. The section only appears in the book if your cow has a legacy allele other than wildtype.
