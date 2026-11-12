@@ -12,9 +12,6 @@
 * **Melanized** - m - incomplete dominant allele that darkens the turtle with each copy present.
 * **Wildtype** - + - recessive allele that does not express the melanized phenotype.
 
-<details>
-<summary>Upcoming Turtle Genes (for future update)</summary>
-
 **Melanin Pigment**
 * **Melanin Pigment** - M - dominant allele that either adds black pigment or makes black pigment dominant. It is an alternative form of melanin with more green tones, darkens the turtle with each copy present. If wildtype green pigment is also present, then the turtle will resemble one with olive pigment.
 * **Wildtype** - + - recessive allele that does not express the melanin pigment phenotype.
@@ -49,7 +46,6 @@
 * **Scale** - S - dominant allele that removes pattern in an outline around the scutes and gives the head and flippers a scaled appearance. Dominant over clown.
 * **Clown** - C - dominant allele that removes pattern in a thicker outline around the scutes, as well as on the head and flippers.
 * **Wildtype** - + - recessive allele that does not express the solid modifier phenotype.
-</details>
 
 **Piebald**
 * **Wildtype** - + - dominant allele that has normal pigment production.
