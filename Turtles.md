@@ -39,7 +39,7 @@
 **Pattern**
 * **Solid** - So - dominant allele that changes the arrangement of the colors, resulting in a solid turtle whose shell color is expressed over the belly color. Dominant over flame and wildtype.
 * **Wildtype** - + - dominant allele that has normal color arrangement.
-* **Flame** - Fl - recessive allele that extends the ventral (belly) color up the sides of the shell. The shape resembles flames. Also expresses if the turtle is het flame combined with het patternless.
+* **Flame** - Fl - recessive allele that extends the ventral (belly) color up the sides of the shell. The shape resembles flames. Also expresses if the turtle is het flame/het patternless.
 * **Patternless** - pl - recessive allele that changes the arrangement of the colors, resulting in a solid turtle whose belly color is expressed over the shell color.
 
 **Solid Modifier**
